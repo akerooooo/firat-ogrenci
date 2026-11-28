@@ -1,30 +1,30 @@
 {
- "sonDeneme": "2026-11-28T16:24:02.906Z",
+ "sonDeneme": "2026-11-28T22:35:32.888Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-11-28T16:24:02.906Z",
+   "sonDeneme": "2026-11-28T22:35:32.888Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-11-28T16:24:02.906Z"
+   "sonBasari": "2026-11-28T22:35:32.888Z"
   },
   "okul": {
-   "sonDeneme": "2026-11-28T16:24:02.906Z",
+   "sonDeneme": "2026-11-28T22:35:32.888Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-11-28T16:24:02.906Z"
+   "sonBasari": "2026-11-28T22:35:32.888Z"
   },
   "otobus": {
    "durum": "ok",
    "kaynak": "https://elazigkart.elazig.bel.tr/wheremybus",
    "hata": null,
-   "sonDeneme": "2026-11-27T23:41:58.273Z",
-   "sonBasari": "2026-11-27T23:41:58.273Z"
+   "sonDeneme": "2026-11-28T22:35:32.888Z",
+   "sonBasari": "2026-11-28T22:35:32.888Z"
   },
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-11-28T16:24:02.906Z",
-   "sonBasari": "2026-11-28T16:24:02.906Z"
+   "sonDeneme": "2026-11-28T22:35:32.888Z",
+   "sonBasari": "2026-11-28T22:35:32.888Z"
   }
  }
 }
