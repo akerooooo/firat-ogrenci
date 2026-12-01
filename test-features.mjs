@@ -139,7 +139,7 @@ console.log('Özellik testleri başarılı: Türkiye saati, filtreler, güvenli 
   assert.equal(r.gidis.seferler[0].etiket, 'yarın 08:00');
   assert.deepEqual(nextDepartures({}, new Date()).gidis.seferler, []);
 }
-import { RESMI_TATILLER, holidayName, monthHasDays, shareText, weekDays } from './model.mjs';
+import { RESMI_TATILLER, holidayName, monthHasDays, shareText, weekDays, pruneToMonth } from './model.mjs';
 assert.equal(holidayName('2027-01-01'), 'Yılbaşı');
 assert.equal(holidayName('2027-03-10'), 'Ramazan Bayramı (2. gün)');
 assert.equal(holidayName('2027-05-17'), 'Kurban Bayramı (2. gün)');
@@ -155,8 +155,7 @@ assert.equal(shareText('2026-12-02', [{ ad: 'Tavuk Haşlama' }, { ad: 'Pirinç P
   '🍽️ 2 Aralık Çarşamba menüsü\nÜniversite (öğle): Tavuk Haşlama, Pirinç Pilavı\nKYK kahvaltı: Peynir, Zeytin\nhttps://x.test/');
 assert.equal(shareText('2026-12-02', [], {}, ''), '🍽️ 2 Aralık Çarşamba menüsü');
 {
-  const { pruneDays } = await import('./updater.mjs');
-  const g = { '2024-01-01': [1], '2026-01-10': [2], '2026-12-01': [3] };
-  assert.deepEqual(Object.keys(pruneDays(g, '2026-12-01')), ['2026-01-10', '2026-12-01']);
-  assert.deepEqual(pruneDays(undefined, '2026-12-01'), {});
+  const g = { '2026-11-30': [1], '2026-12-01': [2], '2026-12-31': [3] };
+  assert.deepEqual(Object.keys(pruneToMonth(g, '2026-12-02')), ['2026-12-01', '2026-12-31']);
+  assert.deepEqual(pruneToMonth(undefined, '2026-12-02'), {});
 }

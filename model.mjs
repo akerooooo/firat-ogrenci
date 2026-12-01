@@ -5,6 +5,11 @@ export function turkeyDay(date = new Date()) {
   const values = Object.fromEntries(parts.map(x => [x.type, x.value]));
   return `${values.year}-${values.month}-${values.day}`;
 }
+// Ayın 1'inden önceki günleri atar; `bugun` Türkiye tarihi (YYYY-MM-DD). Her ay başında geçmiş menüler temizlenir.
+export function pruneToMonth(gunler, bugun) {
+  const ilk = bugun.slice(0, 7) + '-01';
+  return Object.fromEntries(Object.entries(gunler || {}).filter(([d]) => d >= ilk));
+}
 export function shiftDay(day, offset) {
   const date = new Date(`${day}T12:00:00Z`); date.setUTCDate(date.getUTCDate() + offset); return date.toISOString().slice(0, 10);
 }

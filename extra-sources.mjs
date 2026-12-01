@@ -1,4 +1,5 @@
 import * as cheerio from 'cheerio';
+import { pruneToMonth, turkeyDay } from './model.mjs';
 const clean = s => (s || '').replace(/\s+/g, ' ').trim();
 export const TRANSIT_SOURCE = 'https://elazigulasim.com/hatlar/';
 const MONTHS = ['ocak','subat','mart','nisan','mayis','haziran','temmuz','agustos','eylul','ekim','kasim','aralik'];
@@ -142,7 +143,7 @@ export async function updateExtras({ getHtml, read, save, report, pool, now, las
   catch (e) { errors.push(`kampuscepte: ${e.message}`); }
   fillFromBackups(gunler, backups);
   if (Object.values(gunler).some(d => d.kahvalti?.length || d.aksam?.length)) {
-    dorm.sehir = { ad: 'Elazığ', kaynak: url, kaynakAdi: 'KYK Yurt Menü', tur: 'sehir', guncelleme: now, gunler: { ...(dorm.sehir?.gunler || {}), ...gunler } };
+    dorm.sehir = { ad: 'Elazığ', kaynak: url, kaynakAdi: 'KYK Yurt Menü', tur: 'sehir', guncelleme: now, gunler: pruneToMonth({ ...(dorm.sehir?.gunler || {}), ...gunler }, turkeyDay(new Date(now))) };
     save('data/kyk.json', dorm); report('kyk', true, errors.length ? `Bazı kaynaklar alınamadı: ${errors.join(' · ')}` : null);
   } else report('kyk', false, errors.join(' · ') || 'Hiçbir kaynakta menü yok');
   const old = read('data/otobus.json', { hatlar: [] });
