@@ -5,11 +5,12 @@ const el = (tag, text, className) => { const node = document.createElement(tag);
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`firat:${key}`)) ?? fallback; } catch { return fallback; } };
 const store = (key, value) => { try { localStorage.setItem(`firat:${key}`, JSON.stringify(value)); } catch { /* Private browsing can disable storage. */ } };
 const empty = (parent, message, tag = 'li') => parent.replaceChildren(el(tag, message, 'empty'));
-let data = {}, selectedDay = turkeyDay(), busLimit = 6, busy = false, lastCheck = 0;
+let data = {}, selectedDay = turkeyDay(), currentDay = turkeyDay(), seferAuto = seferGunuFor(currentDay), busLimit = 6, busy = false, lastCheck = 0;
 let favorites = read('favoriler', []), visits = read('ziyaretler', {});
 if (!Array.isArray(favorites)) favorites = [];
 if (!visits || typeof visits !== 'object') visits = {};
 
+const PAST_MONTH_TEXT = 'Geçmiş ayların menüleri saklanmıyor.';
 function renderMeals() {
   const weekly = read('yemekGorunum', 'gunluk') === 'haftalik';
   $('gorunumDegistir').textContent = weekly ? 'Günlük görünüm' : 'Haftalık görünüm';
@@ -30,15 +31,17 @@ function renderMeals() {
     name.append(el('span', dish.ad), el('span', `${dish.tur || 'Günün yemeği'}${dish.kcal ? ` · ${dish.kcal} kcal` : ''}`, 'dish-type'));
     row.append(el('span', String(i + 1).padStart(2, '0'), 'dish-num'), name); return row;
   }));
-  if (!dishes.length) empty($('okul'), 'Kayıtlı menü yok. Aşağıda okulun sitesindeki güncel haftalık menü açılıyor.');
+  // Canlı sayfa yalnızca içinde bulunulan haftayı gösterir: geçmiş günler için açılmaz.
+  const pastMonth = selectedDay.slice(0, 7) < turkeyDay().slice(0, 7), showLive = !dishes.length && !closed && selectedDay >= weekDays(turkeyDay())[0];
+  if (!dishes.length) empty($('okul'), showLive ? 'Kayıtlı menü yok. Aşağıda okulun sitesindeki güncel haftalık menü açılıyor.' : pastMonth ? PAST_MONTH_TEXT : 'Bu gün için kayıtlı menü yok.');
   // Fırat sunucuları bulut IP'lerini kesiyor; kayıt yoksa ziyaretçinin kendi bağlantısıyla okul sayfası açılır.
   let canli = $('okulCanli');
-  if (!dishes.length && !closed && !canli) {
+  if (showLive && !canli) {
     canli = Object.assign(el('iframe'), { id: 'okulCanli', className: 'live-menu', src: 'https://unievi.firat.edu.tr/tr#fm', title: 'Üniversite Evi haftalık menü (canlı)', referrerPolicy: 'no-referrer' });
     canli.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups');
     $('okul').after(canli);
   }
-  if (canli) canli.hidden = dishes.length > 0 || closed;
+  if (canli) canli.hidden = !showLive;
   $('kalori').textContent = dishes.length && dishes.every(x => x.kcal > 0) ? `Toplam ${dishes.reduce((sum, x) => sum + x.kcal, 0)} kcal` : '';
   $('okulDurum').textContent = '';
   const menu = data.kyk?.sehir?.gunler?.[selectedDay] || {};
@@ -48,7 +51,7 @@ function renderMeals() {
     // Kaynağın toplamı gibi: her satırın ilk seçeneği.
     if (items.length && items.every(x => parseInt(x.kcal) > 0)) rows.push(el('li', `Toplam ≈ ${items.reduce((sum, x) => sum + parseInt(x.kcal), 0)} kcal`, 'meal-total'));
     $(meal).replaceChildren(...rows);
-    if (!rows.length) empty($(meal), monthHasDays(data.kyk?.sehir?.gunler, selectedDay) ? 'Seçilen tarih ve öğün için menü yayımlanmamış.' : `${monthName(selectedDay)} ayı KYK menüsü henüz yayımlanmadı. Yayımlanınca otomatik eklenecek.`);
+    if (!rows.length) empty($(meal), monthHasDays(data.kyk?.sehir?.gunler, selectedDay) ? 'Seçilen tarih ve öğün için menü yayımlanmamış.' : pastMonth ? PAST_MONTH_TEXT : `${monthName(selectedDay)} ayı KYK menüsü henüz yayımlanmadı. Yayımlanınca otomatik eklenecek.`);
   }
   $('yurtDurum').textContent = 'Elazığ geneli menüdür; yurtlarda değişiklik olabilir.';
   if (weekly) renderWeek();
@@ -75,6 +78,7 @@ function renderWeek() {
       if (items.length) { const ul = el('ul'); ul.append(...items.map(x => el('li', x))); box.append(ul); } else box.append(el('p', '—', 'muted'));
       card.append(box);
     };
+    if (day.slice(0, 7) < today.slice(0, 7) && !dishes.length && !names(menu.kahvalti).length && !names(menu.aksam).length) { card.append(el('p', PAST_MONTH_TEXT, 'muted')); return card; }
     section('Üniversite', dishes, isWeekend(day) || !!holiday);
     section('KYK Kahvaltı', names(menu.kahvalti), false);
     section('KYK Akşam', names(menu.aksam), false);
@@ -159,6 +163,7 @@ function updateCountdowns() {
 setInterval(updateCountdowns, 30000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateCountdowns(); });
 async function refresh() {
+  rollDay();
   if (busy) return; busy = true; $('guncelleme').textContent = 'Kayıtlı veriler kontrol ediliyor…';
   const names = ['okul', 'kyk', 'otobus', 'durum'];
   const results = await Promise.allSettled(names.map(async name => {
@@ -185,7 +190,20 @@ $('buguneDon').onclick = () => { selectedDay = turkeyDay(); renderMeals(); };
 for (const id of ['ara', 'hatSiralama', 'favoriler', 'seferGunu']) $(id).addEventListener(id === 'ara' ? 'input' : 'change', () => { busLimit = 6; renderBuses(); });
 $('dahaFazlaHat').onclick = () => { busLimit += 6; renderBuses(); };
 document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => { document.querySelectorAll('nav a').forEach(x => x.classList.toggle('active', x === a)); }));
-const weekday = new Date(turkeyDay()+'T12:00:00Z').getUTCDay(); $('seferGunu').value = weekday===0?'2':weekday===6?'1':'0';
+// Sefer günü: Pazar=2, Cumartesi=1, diğer günler=0 (hafta içi).
+function seferGunuFor(day) { const weekday = new Date(`${day}T12:00:00Z`).getUTCDay(); return weekday === 0 ? '2' : weekday === 6 ? '1' : '0'; }
+// Sayfa gece yarısını geçtiyse bugünü ve otomatik sefer günü seçimini yeni güne taşır; kullanıcının elle seçtiği değere dokunmaz.
+function rollDay() {
+  const today = turkeyDay(); if (today === currentDay) return;
+  if (selectedDay === currentDay) selectedDay = today;
+  const nextAuto = seferGunuFor(today);
+  if ($('seferGunu').value === seferAuto) $('seferGunu').value = nextAuto;
+  seferAuto = nextAuto; currentDay = today;
+  renderMeals(); renderBuses();
+}
+$('seferGunu').value = seferAuto;
+setInterval(rollDay, 60_000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) rollDay(); });
 refresh();
 setInterval(refresh, HALF_HOUR);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastCheck >= HALF_HOUR) refresh(); });
