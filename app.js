@@ -4,14 +4,11 @@ const $ = id => document.getElementById(id);
 const el = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; if (className) node.className = className; return node; };
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`firat:${key}`)) ?? fallback; } catch { return fallback; } };
 const store = (key, value) => { try { localStorage.setItem(`firat:${key}`, JSON.stringify(value)); } catch { /* Private browsing can disable storage. */ } };
-const dateText = (value, full = false) => value ? new Date(value.length === 10 ? `${value}T12:00:00+03:00` : value).toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: full ? 'long' : 'short', ...(full ? { hour: '2-digit', minute: '2-digit' } : { year: 'numeric' }) }) : 'Tarih belirtilmemiş';
 const empty = (parent, message, tag = 'li') => parent.replaceChildren(el(tag, message, 'empty'));
 let data = {}, selectedDay = turkeyDay(), busLimit = 6, busy = false, lastCheck = 0;
 let favorites = read('favoriler', []), visits = read('ziyaretler', {});
 if (!Array.isArray(favorites)) favorites = [];
 if (!visits || typeof visits !== 'object') visits = {};
-const sourceStatus = id => data.durum?.kaynaklar?.[id];
-function freshText(timestamp, maxAge = 2 * HALF_HOUR) { return timestamp ? `Son başarılı kontrol: ${dateText(timestamp, true)}${Date.now() - Date.parse(timestamp) > maxAge ? ' · Güncelleme gecikmiş olabilir' : ''}` : 'Kaynak henüz doğrulanmadı'; }
 
 function renderMeals() {
   const weekly = read('yemekGorunum', 'gunluk') === 'haftalik';
@@ -43,7 +40,7 @@ function renderMeals() {
   }
   if (canli) canli.hidden = dishes.length > 0 || closed;
   $('kalori').textContent = dishes.length && dishes.every(x => x.kcal > 0) ? `Toplam ${dishes.reduce((sum, x) => sum + x.kcal, 0)} kcal` : '';
-  $('okulDurum').textContent = `${freshText(data.okul?.guncelleme)}${sourceStatus('okul')?.durum === 'hata' ? ' · Son kontrol başarısız; kayıtlı menü gösteriliyor.' : ''}${dishes[0]?.kaynak ? ` · Kaynak: ${dishes[0].kaynak} (resmî değil)` : ''}`;
+  $('okulDurum').textContent = '';
   const menu = data.kyk?.sehir?.gunler?.[selectedDay] || {};
   for (const meal of ['kahvalti', 'aksam']) {
     const items = (menu[meal] || []).map(x => typeof x === 'string' ? { ad: x } : x);
@@ -51,12 +48,9 @@ function renderMeals() {
     // Kaynağın toplamı gibi: her satırın ilk seçeneği.
     if (items.length && items.every(x => parseInt(x.kcal) > 0)) rows.push(el('li', `Toplam ≈ ${items.reduce((sum, x) => sum + parseInt(x.kcal), 0)} kcal`, 'meal-total'));
     $(meal).replaceChildren(...rows);
-    if (!rows.length) empty($(meal), monthHasDays(data.kyk?.sehir?.gunler, selectedDay) ? 'Seçilen tarih ve öğün için kaynakta menü yayımlanmamış.' : `${monthName(selectedDay)} ayı KYK menüsü henüz yayımlanmadı. Yayımlanınca otomatik eklenecek.`);
+    if (!rows.length) empty($(meal), monthHasDays(data.kyk?.sehir?.gunler, selectedDay) ? 'Seçilen tarih ve öğün için menü yayımlanmamış.' : `${monthName(selectedDay)} ayı KYK menüsü henüz yayımlanmadı. Yayımlanınca otomatik eklenecek.`);
   }
-  $('yurtDurum').replaceChildren(el('span', 'Elazığ geneli menüdür; yurtlarda değişiklik olabilir. '));
-  $('yurtDurum').append(el('span', ' · '+freshText(data.kyk?.sehir?.guncelleme)+(sourceStatus('kyk')?.durum === 'hata' ? ' · Son kontrol başarısız; kayıtlı menü gösteriliyor.' : '')));
-  const yedek = Object.entries(menu.kaynaklar || {}).map(([meal, ad]) => `${meal === 'kahvalti' ? 'Kahvaltı' : 'Akşam'}: ${ad}`);
-  if (yedek.length) $('yurtDurum').append(el('span', ` · Yedek kaynak (${yedek.join(', ')})`));
+  $('yurtDurum').textContent = 'Elazığ geneli menüdür; yurtlarda değişiklik olabilir.';
   if (weekly) renderWeek();
 
 }
@@ -113,8 +107,7 @@ function renderBuses() {
     top.append(number, title, favorite);
     const detail = el('details'); detail.dataset.route=key; detail.open=openRoutes.has(key); detail.append(el('summary', 'Saatleri ve güzergâhı görüntüle'));
     const schedule = h.tarifeler?.[$('seferGunu').value];
-    for (const [key,label] of [['gidis','Gidiş'],['donus','Dönüş']]) { const trip=schedule?.[key]; detail.append(el('p',label+' · '+(trip?.durak||'Başlangıç durağı'))); const times=el('div',undefined,'time-grid'); for(const time of trip?.saatler||[]) times.append(el('span',time,'time-chip')); if(!trip?.saatler?.length) times.append(el('p','Kaynakta kayıtlı tarife yok.')); detail.append(times); }
-    if(schedule?.guncelleme) detail.append(el('p',freshText(schedule.guncelleme, 48 * 60 * 60 * 1000)));
+    for (const [key,label] of [['gidis','Gidiş'],['donus','Dönüş']]) { const trip=schedule?.[key]; detail.append(el('p',label+' · '+(trip?.durak||'Başlangıç durağı'))); const times=el('div',undefined,'time-grid'); for(const time of trip?.saatler||[]) times.append(el('span',time,'time-chip')); if(!trip?.saatler?.length) times.append(el('p','Kayıtlı tarife yok.')); detail.append(times); }
     if(schedule?.hata || h.tarifeHata) detail.append(el('p','Son tarife kontrolü başarısız; varsa önceki kayıt gösteriliyor.'));
     if (h.gidis) detail.append(el('p', `Gidiş: ${h.gidis}`));
     if (h.donus) detail.append(el('p', `Dönüş: ${h.donus}`));
@@ -181,7 +174,7 @@ async function refresh() {
   const errors = [];
   results.forEach((result, i) => { if (result.status === 'fulfilled') data[names[i]] = result.value; else errors.push(names[i]); });
   renderMeals(); renderBuses(); lastCheck = Date.now();
-  $('guncelleme').textContent = errors.length ? 'Bazı veriler alınamadı. Varsa son kayıtlar gösteriliyor; tekrar kontrol edebilirsin.' : `Son kaynak kontrolü: ${dateText(data.durum?.sonDeneme || data.okul?.guncelleme, true)} · Yemek: 30 dk · Otobüs: günde 1` ;
+  $('guncelleme').textContent = errors.length ? 'Bazı veriler alınamadı. Varsa son kayıtlar gösteriliyor; tekrar kontrol edebilirsin.' : '';
   busy = false;
 }
 $('geri').onclick = () => shiftView(-1);

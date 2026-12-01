@@ -1,4 +1,4 @@
-import { turkeyDay, safeExternalUrl } from './model.mjs';
+import { turkeyDay } from './model.mjs';
 const TURLER = new Set(['sinav', 'tatil', 'kayit', 'ders', 'diger']);
 const TUR_AD = { sinav: 'Sınav', tatil: 'Tatil', kayit: 'Kayıt', ders: 'Ders', diger: 'Diğer' };
 const validDay = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T12:00:00Z`));
@@ -46,13 +46,6 @@ export function renderTakvim(data, today = turkeyDay()) {
       }
       children.push(list);
     }
-  }
-  const url = safeExternalUrl(data?.kaynak);
-  if (url && url !== '#') {
-    const note = el('p', undefined, 'data-note'), a = el('a', 'Resmî takvim');
-    a.href = url; a.target = '_blank'; a.rel = 'noopener';
-    note.append(a, ` · ${data.kaynakAdi || 'Fırat Üniversitesi'}${validDay(data.kontrol) ? ` · Kontrol: ${fmt(data.kontrol)}` : ''}`);
-    children.push(note);
   }
   root.replaceChildren(...children);
 }
