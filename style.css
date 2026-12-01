@@ -22,3 +22,17 @@
 .live-menu{display:block;width:100%;height:560px;margin-top:12px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
 .live-menu[hidden]{display:none}
 .meal-card li.meal-total{margin-top:8px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;font-weight:600;color:var(--muted)}
+
+/* Yemek: haftalık görünüm, paylaş, tatil */
+.meal-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.meal-tools .secondary{min-height:36px;padding:8px 14px}
+.holiday-pill{background:var(--wine-light);color:var(--wine);border:1px solid var(--line);font-size:11px}
+.week-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.week-day{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:16px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.week-day.today{border-color:var(--wine);box-shadow:0 0 0 1px var(--wine)}
+.week-day.selected:not(.today){background:var(--wine-light)}
+.week-head{border:0;background:none;padding:0;text-align:left;font-weight:700;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.week-day .pill{align-self:flex-start}
+.week-meal h4{margin:0 0 4px;font-size:11px;letter-spacing:.5px;color:var(--muted);text-transform:uppercase}
+.week-meal li{font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:600px){.week-grid{grid-template-columns:minmax(0,1fr)}.meal-tools .secondary{flex:1}}
