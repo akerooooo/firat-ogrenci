@@ -8,6 +8,9 @@ export function turkeyDay(date = new Date()) {
 export function shiftDay(day, offset) {
   const date = new Date(`${day}T12:00:00Z`); date.setUTCDate(date.getUTCDate() + offset); return date.toISOString().slice(0, 10);
 }
+export function isWeekend(day) {
+  const weekday = new Date(`${day}T12:00:00Z`).getUTCDay(); return weekday === 0 || weekday === 6;
+}
 export function mealDayLabel(day, today = turkeyDay()) {
   if (day === today) return 'Bugün ne yesek?';
   if (day === shiftDay(today, -1)) return 'Dün ne vardı?';

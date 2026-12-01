@@ -1,4 +1,4 @@
-import { HALF_HOUR, mealDayLabel, fold, turkeyDay, shiftDay, routeKey, sortRoutes, campusScore } from './model.mjs';
+import { HALF_HOUR, mealDayLabel, fold, turkeyDay, shiftDay, isWeekend, routeKey, sortRoutes, campusScore } from './model.mjs';
 const $ = id => document.getElementById(id);
 const el = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; if (className) node.className = className; return node; };
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`firat:${key}`)) ?? fallback; } catch { return fallback; } };
@@ -17,6 +17,9 @@ function renderMeals() {
   $('buguneDon').hidden = selectedDay === turkeyDay();
   $('gunAd').textContent = new Date(`${selectedDay}T12:00:00+03:00`).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', weekday: 'short' });
   const dishes = data.okul?.gunler?.[selectedDay] || [];
+  // Hafta sonu okul yemekhanesi menüsü yoksa kart tamamen gizlenir.
+  const closed = isWeekend(selectedDay) && !dishes.length;
+  $('okulKart').hidden = closed;
   $('okul').replaceChildren(...dishes.map((dish, i) => {
     const row = el('li'), name = el('div', undefined, 'dish-name');
     name.append(el('span', dish.ad), el('span', `${dish.tur || 'Günün yemeği'}${dish.kcal ? ` · ${dish.kcal} kcal` : ''}`, 'dish-type'));
@@ -25,12 +28,12 @@ function renderMeals() {
   if (!dishes.length) empty($('okul'), 'Kayıtlı menü yok. Aşağıda okulun sitesindeki güncel haftalık menü açılıyor.');
   // Fırat sunucuları bulut IP'lerini kesiyor; kayıt yoksa ziyaretçinin kendi bağlantısıyla okul sayfası açılır.
   let canli = $('okulCanli');
-  if (!dishes.length && !canli) {
+  if (!dishes.length && !closed && !canli) {
     canli = Object.assign(el('iframe'), { id: 'okulCanli', className: 'live-menu', src: 'https://unievi.firat.edu.tr/tr#fm', title: 'Üniversite Evi haftalık menü (canlı)', referrerPolicy: 'no-referrer' });
     canli.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups');
     $('okul').after(canli);
   }
-  if (canli) canli.hidden = dishes.length > 0;
+  if (canli) canli.hidden = dishes.length > 0 || closed;
   $('kalori').textContent = dishes.length && dishes.every(x => x.kcal > 0) ? `Toplam ${dishes.reduce((sum, x) => sum + x.kcal, 0)} kcal` : '';
   $('okulDurum').textContent = `${freshText(data.okul?.guncelleme)}${sourceStatus('okul')?.durum === 'hata' ? ' · Son kontrol başarısız; kayıtlı menü gösteriliyor.' : ''}${dishes[0]?.kaynak ? ` · Kaynak: ${dishes[0].kaynak} (resmî değil)` : ''}`;
   const menu = data.kyk?.sehir?.gunler?.[selectedDay] || {};

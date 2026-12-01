@@ -6,7 +6,7 @@ assert.equal(shouldUpdateTransit('2026-11-05T22:00:00Z', '2026-11-06T20:59:59Z')
 assert.equal(shouldUpdateTransit('2026-11-06T20:59:59Z', '2026-11-06T21:00:00Z'), true);
 assert.equal(shouldUpdateTransit(undefined, '2026-11-06T10:00:00Z'), true);
 import { sanitize, parseDetail, parseDorms, discoverDepartments, pool } from './updater.mjs';
-import { safeExternalUrl, turkeyDay, shiftDay, filterAnnouncements, sortRoutes, routeKey, fold } from './model.mjs';
+import { safeExternalUrl, turkeyDay, shiftDay, isWeekend, filterAnnouncements, sortRoutes, routeKey, fold } from './model.mjs';
 
 for (const url of ['javascript:alert(1)', 'data:text/html,bad', 'https://user:password@example.com', '//example.com', null]) assert.equal(safeExternalUrl(url), '#');
 assert.equal(safeExternalUrl('https://example.com/menu'), 'https://example.com/menu');
@@ -16,6 +16,7 @@ assert.ok(!/onload|onerror|<svg|<math|<script|data:text|style=|id=/.test(malicio
 assert.equal(turkeyDay(new Date('2026-11-05T22:15:00Z')), '2026-11-06');
 assert.equal(shiftDay('2026-12-31', 1), '2027-01-01');
 assert.equal(shiftDay('2028-03-01', -1), '2028-02-29');
+assert.deepEqual(['2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07'].map(isWeekend), [false, true, true, false]);
 assert.equal(fold('ÇAYDAÇIRA'), 'caydacira');
 const cleaned = sanitize('<script>alert(1)</script><p onclick="bad()">Duyuru<img src="/a.png" onerror="bad()"><a href="javascript:alert(1)">Kötü</a><a href="/file/1">Ek</a></p>', 'https://test.firat.edu.tr/a');
 assert.ok(!/script|onclick|onerror|javascript/.test(cleaned));
