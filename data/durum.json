@@ -1,30 +1,30 @@
 {
- "sonDeneme": "2026-11-30T13:23:26.579Z",
+ "sonDeneme": "2026-12-01T04:10:35.443Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-11-30T13:23:26.579Z",
+   "sonDeneme": "2026-12-01T04:10:35.443Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-11-30T13:23:26.579Z"
+   "sonBasari": "2026-12-01T04:10:35.443Z"
   },
   "okul": {
-   "sonDeneme": "2026-11-30T13:23:26.579Z",
+   "sonDeneme": "2026-12-01T04:10:35.443Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-11-30T13:23:26.579Z"
+   "sonBasari": "2026-12-01T04:10:35.443Z"
   },
   "otobus": {
    "durum": "ok",
    "kaynak": "https://elazigkart.elazig.bel.tr/wheremybus",
    "hata": null,
-   "sonDeneme": "2026-11-30T02:39:17.842Z",
-   "sonBasari": "2026-11-30T02:39:17.842Z"
+   "sonDeneme": "2026-12-01T04:10:35.443Z",
+   "sonBasari": "2026-12-01T04:10:35.443Z"
   },
   "kyk": {
    "durum": "ok",
-   "hata": null,
-   "sonDeneme": "2026-11-30T13:23:26.579Z",
-   "sonBasari": "2026-11-30T13:23:26.579Z"
+   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026 -> HTTP 404",
+   "sonDeneme": "2026-12-01T04:10:35.443Z",
+   "sonBasari": "2026-12-01T04:10:35.443Z"
   }
  }
 }
