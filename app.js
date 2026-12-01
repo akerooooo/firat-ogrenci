@@ -1,4 +1,5 @@
 import { HALF_HOUR, mealDayLabel, fold, turkeyDay, shiftDay, isWeekend, routeKey, sortRoutes, campusScore } from './model.mjs';
+import { initTakvim } from './takvim.mjs';
 const $ = id => document.getElementById(id);
 const el = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; if (className) node.className = className; return node; };
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`firat:${key}`)) ?? fallback; } catch { return fallback; } };
@@ -130,3 +131,4 @@ refreshWeather();
 setInterval(refreshWeather, HALF_HOUR);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshWeather(); });
 window.addEventListener('pageshow', event => { if (event.persisted) refreshWeather(); });
+initTakvim();

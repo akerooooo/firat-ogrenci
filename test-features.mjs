@@ -98,4 +98,19 @@ const upgraded = fillFromBackups(
 assert.deepEqual(upgraded.a, { aksam: [{ ad: 'Mercimek Çorba / Yayla', kcal: '140 / 118' }], kaynaklar: { aksam: 'KEL' } });
 assert.deepEqual(upgraded.b, { aksam: [{ ad: 'Ana', kcal: '100' }] });
 assert.deepEqual(upgraded.c, { aksam: ['Düz'] });
+// Akademik takvim yardımcıları
+{
+  const { upcomingEvents, countdownText } = await import('./takvim.mjs');
+  const range = { ad: 'Final', baslangic: '2027-01-11', bitis: '2027-01-24', tur: 'sinav' }, single = { ad: 'Vize', baslangic: '2026-12-10', tur: 'sinav' };
+  assert.equal(countdownText(range, '2027-01-01'), '10 gün kaldı');
+  assert.equal(countdownText(range, '2027-01-10'), 'Yarın başlıyor');
+  assert.equal(countdownText(range, '2027-01-11'), 'Bugün başlıyor · 13 gün sürecek');
+  assert.equal(countdownText(range, '2027-01-20'), 'Devam ediyor · 4 gün kaldı');
+  assert.equal(countdownText(range, '2027-01-24'), 'Bugün son gün');
+  assert.equal(countdownText(range, '2027-01-25'), 'Sona erdi');
+  assert.equal(countdownText(single, '2026-12-10'), 'Bugün başlıyor');
+  assert.deepEqual(upcomingEvents([range, single, { ad: 'Eski', baslangic: '2026-09-01', bitis: '2026-09-05' }, { ad: 'Bozuk', baslangic: 'x' }], '2026-12-10').map(e => e.ad), ['Vize', 'Final']);
+  assert.deepEqual(upcomingEvents([range, single], '2027-01-24').map(e => e.ad), ['Final']);
+  assert.deepEqual(upcomingEvents(undefined, '2026-12-10'), []);
+}
 console.log('Özellik testleri başarılı: Türkiye saati, filtreler, güvenli okuyucu, bölüm/yurt ayrıştırma, hat sıralaması, KYK seçmeli yemekler, yedek kaynaklar ve kaloriler.');
