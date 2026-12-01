@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "scrape": "node scrape.mjs",
-    "test": "node test.mjs && node test-features.mjs",
+    "test": "node test.mjs && node test-features.mjs && node test-saglik.mjs",
     "build": "node build.mjs",
     "dev": "node server.mjs"
   },
