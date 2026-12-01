@@ -116,6 +116,12 @@ export function parseKampusCepte(js) {
   return gunler;
 }
 
+// Bir yıldan eski günleri atar (dosya boyutunu sınırlar); `bugun` YYYY-MM-DD, `gun` varsayılan 400.
+export function pruneDays(gunler, bugun, gun = 400) {
+  const sinir = new Date(Date.parse(`${bugun}T00:00:00Z`) - gun * 864e5).toISOString().slice(0, 10);
+  return Object.fromEntries(Object.entries(gunler || {}).filter(([d]) => d >= sinir));
+}
+
 export async function update() {
   mkdirSync('data', { recursive: true });
   const now = new Date().toISOString();
@@ -131,14 +137,16 @@ export async function update() {
       try {
         const gunler = parseOkulMenu(await getHtml('https://unievi.firat.edu.tr/tr'));
         if (!Object.keys(gunler).length) throw new Error('Menü boş');
-        save('data/okul.json', { guncelleme: now, kaynak: 'https://unievi.firat.edu.tr/tr', gunler }); report('okul', true);
+        // Geçmiş haftalar kaybolmasın: eski günler korunur, aynı tarihler yeni veriyle güncellenir.
+        const eski = oku('data/okul.json', {}).gunler || {};
+        save('data/okul.json', { guncelleme: now, kaynak: 'https://unievi.firat.edu.tr/tr', gunler: pruneDays({ ...eski, ...gunler }, now.slice(0, 10)) }); report('okul', true);
       } catch (e) {
         try {
           const yedek = parseKampusCepte(await getHtml(KC_KAYNAK));
           if (!Object.keys(yedek).length) throw new Error('KampüsCepte menüsü boş');
           // Resmî kaynaktan gelmiş günler (kalorili) korunur; yalnızca eksik günler yedekten eklenir.
           const eski = oku('data/okul.json', {}).gunler || {};
-          save('data/okul.json', { guncelleme: now, kaynak: KC_KAYNAK, gunler: { ...yedek, ...eski } });
+          save('data/okul.json', { guncelleme: now, kaynak: KC_KAYNAK, gunler: pruneDays({ ...yedek, ...eski }, now.slice(0, 10)) });
           report('okul', true);
           reports.okul.hata = `Resmî site erişilemedi (${e.message}); eksik günler KampüsCepte'den alındı.`;
         } catch (e2) { report('okul', false, `${e.message} · Yedek: ${e2.message}`); }

@@ -154,3 +154,9 @@ assert.equal(weekDays('2026-12-06')[0], '2026-11-30');
 assert.equal(shareText('2026-12-02', [{ ad: 'Tavuk Haşlama' }, { ad: 'Pirinç Pilavı' }], { kahvalti: ['Peynir', { ad: 'Zeytin' }], aksam: [] }, 'https://x.test/'),
   '🍽️ 2 Aralık Çarşamba menüsü\nÜniversite (öğle): Tavuk Haşlama, Pirinç Pilavı\nKYK kahvaltı: Peynir, Zeytin\nhttps://x.test/');
 assert.equal(shareText('2026-12-02', [], {}, ''), '🍽️ 2 Aralık Çarşamba menüsü');
+{
+  const { pruneDays } = await import('./updater.mjs');
+  const g = { '2024-01-01': [1], '2026-01-10': [2], '2026-12-01': [3] };
+  assert.deepEqual(Object.keys(pruneDays(g, '2026-12-01')), ['2026-01-10', '2026-12-01']);
+  assert.deepEqual(pruneDays(undefined, '2026-12-01'), {});
+}
