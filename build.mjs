@@ -18,4 +18,10 @@ for (const file of readdirSync('dist/data').filter(name => name.endsWith('.json'
   const path = `dist/data/${file}`;
   writeFileSync(path, JSON.stringify(JSON.parse(readFileSync(path, 'utf8'))));
 }
+// Service worker: sürüm, içerik karmasından türetilir; önbelleğe alınacak dosyalar hashli adlarıyla yazılır.
+const versioned = file => `${file}?v=${hash(`dist/${file}`)}`;
+const shell = ['./', 'index.html', ...['style.css', 'app.js', 'model.mjs', 'theme.js'].map(versioned), 'manifest.webmanifest', 'favicon.svg', ...readdirSync('dist/icons').map(f => `icons/${f}`)];
+const dataFiles = publishedData.map(f => `data/${f}`);
+const version = createHash('sha256').update(shell.map(f => f === './' || f.includes('?') ? f : `${f}:${hash(`dist/${f}`)}`).join('|')).digest('hex').slice(0, 12);
+writeFileSync('dist/sw.js', readFileSync('sw.js', 'utf8').replace('__VERSION__', version).replace('/*__ASSETS__*/[]', JSON.stringify([...shell, ...dataFiles], null, 2)));
 console.log('Site dist klasöründe hazır.');

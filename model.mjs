@@ -49,3 +49,23 @@ export function safeExternalUrl(value) {
   try { const url = new URL(value); return ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password ? url.href : '#'; }
   catch { return '#'; }
 }
+
+// --- Otobüs geri sayımı: tarifeye göre sonraki seferler (Türkiye saati, UTC+3) ---
+const dayType = day => { const w = new Date(`${day}T12:00:00Z`).getUTCDay(); return w === 0 ? '2' : w === 6 ? '1' : '0'; };
+export function nextDepartures(route, now = new Date(), count = 2) {
+  const day = turkeyDay(now), turkey = new Date(now.getTime() + 3 * 3600e3);
+  const nowMin = turkey.getUTCHours() * 60 + turkey.getUTCMinutes();
+  const minutes = t => { const m = /^(\d{1,2}):(\d{2})$/.exec(t); return m ? Number(m[1]) * 60 + Number(m[2]) : NaN; };
+  const times = (d, dir) => (route?.tarifeler?.[dayType(d)]?.[dir]?.saatler || []).map(t => ({ t, m: minutes(t) })).filter(x => Number.isFinite(x.m)).sort((a, b) => a.m - b.m);
+  const out = {};
+  for (const dir of ['gidis', 'donus']) {
+    const durak = route?.tarifeler?.[dayType(day)]?.[dir]?.durak || route?.tarifeler?.[dayType(shiftDay(day, 1))]?.[dir]?.durak || '';
+    let next = times(day, dir).filter(x => x.m >= nowMin).slice(0, count).map(x => ({ saat: x.t, dakika: x.m - nowMin, yarin: false, etiket: x.t }));
+    if (!next.length) {
+      const first = times(shiftDay(day, 1), dir)[0];
+      if (first) next = [{ saat: first.t, dakika: first.m + 1440 - nowMin, yarin: true, etiket: `yarın ${first.t}` }];
+    }
+    out[dir] = { durak, seferler: next };
+  }
+  return out;
+}

@@ -22,3 +22,17 @@
 .live-menu{display:block;width:100%;height:560px;margin-top:12px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
 .live-menu[hidden]{display:none}
 .meal-card li.meal-total{margin-top:8px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;font-weight:600;color:var(--muted)}
+
+/* Otobüs geri sayım, çevrimdışı */
+.bus-next{margin:10px 0 4px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--radius);font-size:13px;line-height:1.45}
+.bus-next-row{margin:0 0 4px;display:flex;flex-wrap:wrap;gap:2px 0;align-items:baseline}
+.bus-next-stop{color:var(--muted);margin-right:8px}
+.bus-next-time{font-variant-numeric:tabular-nums;font-weight:600}
+.bus-next-note{display:block;color:var(--muted);font-size:11px}
+.fav-strip{margin:0 0 16px;padding:12px;border:1px solid var(--line);border-radius:var(--radius)}
+.fav-strip[hidden]{display:none}
+.fav-strip-title{margin:0 0 8px;font-size:14px}
+.fav-strip .bus-next{border:0;padding:4px 0;margin:2px 0 8px}
+.fav-item{min-width:0;overflow-wrap:anywhere}
+.offline-banner{position:sticky;top:0;z-index:50;padding:8px 16px;text-align:center;font-size:13px;font-weight:600;background:#b45309;color:#fff}
+.offline-banner[hidden]{display:none}

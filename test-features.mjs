@@ -99,3 +99,28 @@ assert.deepEqual(upgraded.a, { aksam: [{ ad: 'Mercimek Çorba / Yayla', kcal: '1
 assert.deepEqual(upgraded.b, { aksam: [{ ad: 'Ana', kcal: '100' }] });
 assert.deepEqual(upgraded.c, { aksam: ['Düz'] });
 console.log('Özellik testleri başarılı: Türkiye saati, filtreler, güvenli okuyucu, bölüm/yurt ayrıştırma, hat sıralaması, KYK seçmeli yemekler, yedek kaynaklar ve kaloriler.');
+
+// Otobüs geri sayımı
+{
+  const { nextDepartures } = await import('./model.mjs');
+  const mk = saat => ({ gidis: { durak: 'A', saatler: saat }, donus: { durak: 'B', saatler: saat } });
+  const route = { tarifeler: { '0': mk(['06:00', '14:20', '14:50', '23:30']), '1': mk(['08:00', '20:00']), '2': mk(['09:00']) } };
+  const at = iso => nextDepartures(route, new Date(iso));
+  // 2026-12-02 Çarşamba 14:08 (11:08Z)
+  let r = at('2026-12-02T11:08:00Z');
+  assert.deepEqual(r.gidis.seferler.map(s => [s.saat, s.dakika]), [['14:20', 12], ['14:50', 42]]);
+  assert.equal(r.donus.durak, 'B');
+  // Cumartesi 07:30 (04:30Z) -> Cumartesi tarifesi
+  r = at('2026-12-05T04:30:00Z');
+  assert.deepEqual(r.gidis.seferler.map(s => s.saat), ['08:00', '20:00']);
+  // Pazar 09:00 tam saatte -> 0 dk
+  r = at('2026-12-06T06:00:00Z');
+  assert.deepEqual(r.gidis.seferler.map(s => [s.saat, s.dakika]), [['09:00', 0]]);
+  // Son seferden sonra: Çarşamba 23:45 -> yarın 06:00
+  r = at('2026-12-02T20:45:00Z');
+  assert.deepEqual(r.gidis.seferler, [{ saat: '06:00', dakika: 375, yarin: true, etiket: 'yarın 06:00' }]);
+  // Cuma gece son seferden sonra -> Cumartesi tarifesi
+  r = at('2026-12-04T20:45:00Z');
+  assert.equal(r.gidis.seferler[0].etiket, 'yarın 08:00');
+  assert.deepEqual(nextDepartures({}, new Date()).gidis.seferler, []);
+}

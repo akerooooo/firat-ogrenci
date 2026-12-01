@@ -1,4 +1,4 @@
-import { HALF_HOUR, mealDayLabel, fold, turkeyDay, shiftDay, isWeekend, routeKey, sortRoutes, campusScore } from './model.mjs';
+import { HALF_HOUR, mealDayLabel, fold, turkeyDay, shiftDay, isWeekend, routeKey, sortRoutes, campusScore, nextDepartures } from './model.mjs';
 const $ = id => document.getElementById(id);
 const el = (tag, text, className) => { const node = document.createElement(tag); if (text !== undefined) node.textContent = text; if (className) node.className = className; return node; };
 const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(`firat:${key}`)) ?? fallback; } catch { return fallback; } };
@@ -73,11 +73,50 @@ function renderBuses() {
     if (!h.gidis && !h.donus) detail.append(el('p', 'Bu hat için kayıtlı güzergâh ayrıntısı bulunmuyor.'));
     
     let counted = detail.open; detail.addEventListener('toggle', () => { if (detail.open && !counted) { counted = true; visits[key] = (visits[key] || 0) + 1; store('ziyaretler', visits); } });
-    card.append(top, detail); return card;
+    card.append(top, nextBlock(h, key), detail); return card;
   }));
   if (!filtered.length) empty($('hatlar'), $('favoriler').checked ? 'Henüz eşleşen bir favorin yok. Yıldız simgesiyle hat ekleyebilirsin.' : 'Eşleşen hat bulunamadı.', 'p');
   $('dahaFazlaHat').hidden = filtered.length <= busLimit;
+  renderFavoriteStrip();
 }
+const dirLabels = { gidis: 'Gidiş', donus: 'Dönüş' };
+const minuteText = m => m < 1 ? 'şimdi' : m < 60 ? `${m} dk` : `${Math.floor(m / 60)} sa${m % 60 ? ` ${m % 60} dk` : ''}`;
+function nextText(info) {
+  const [first, ...rest] = info.seferler;
+  if (!first) return 'Kayıtlı sefer yok';
+  return `Sonraki: ${first.etiket} (${minuteText(first.dakika)})${rest.length ? ' · ' + rest.map(s => s.etiket).join(' · ') : ''}`;
+}
+function nextBlock(route, key) {
+  const box = el('div', undefined, 'bus-next'), info = nextDepartures(route);
+  for (const dir of ['gidis', 'donus']) {
+    const row = el('p', undefined, 'bus-next-row'); row.dataset.route = key; row.dataset.dir = dir;
+    row.append(el('b', dirLabels[dir], 'bus-next-dir'), el('span', info[dir].durak ? ` · ${info[dir].durak}` : '', 'bus-next-stop'), el('span', nextText(info[dir]), 'bus-next-time'));
+    box.append(row);
+  }
+  box.append(el('small', 'Tarifeye göre; canlı takip değildir.', 'bus-next-note'));
+  return box;
+}
+function renderFavoriteStrip() {
+  let strip = $('favoriSerit');
+  if (!strip) { strip = el('section', undefined, 'fav-strip'); strip.id = 'favoriSerit'; strip.setAttribute('aria-label', 'Favori hatlarım'); document.querySelector('#otobus .bus-toolbar')?.before(strip); }
+  const routes = (data.otobus?.hatlar || []).filter(h => favorites.includes(routeKey(h)));
+  strip.hidden = !routes.length;
+  if (!routes.length) { strip.replaceChildren(); return; }
+  strip.replaceChildren(el('h3', 'Favori hatlarım', 'fav-strip-title'), ...routes.map(h => { const item = el('div', undefined, 'fav-item'); item.append(el('strong', `${h.numaraDogrulandi ? h.numara + ' · ' : ''}${h.ad}`), nextBlock(h, routeKey(h))); return item; }), el('small', 'Tarifeye göre; canlı takip değildir.', 'bus-next-note'));
+  strip.querySelectorAll('.fav-item .bus-next-note').forEach(n => n.remove());
+}
+// Geri sayım: yalnızca metinleri günceller, kartları yeniden kurmaz.
+function updateCountdowns() {
+  const routes = new Map((data.otobus?.hatlar || []).map(h => [routeKey(h), h])), cache = new Map(), now = new Date();
+  document.querySelectorAll('.bus-next-row').forEach(row => {
+    const route = routes.get(row.dataset.route); if (!route) return;
+    if (!cache.has(row.dataset.route)) cache.set(row.dataset.route, nextDepartures(route, now));
+    const info = cache.get(row.dataset.route)[row.dataset.dir], target = row.querySelector('.bus-next-time'), text = nextText(info);
+    if (target.textContent !== text) target.textContent = text;
+  });
+}
+setInterval(updateCountdowns, 30000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) updateCountdowns(); });
 async function refresh() {
   if (busy) return; busy = true; $('guncelleme').textContent = 'Kayıtlı veriler kontrol ediliyor…';
   const names = ['okul', 'kyk', 'otobus', 'durum'];
@@ -130,3 +169,13 @@ refreshWeather();
 setInterval(refreshWeather, HALF_HOUR);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshWeather(); });
 window.addEventListener('pageshow', event => { if (event.persisted) refreshWeather(); });
+
+// Çevrimdışı çalışma: service worker ve bağlantı uyarısı
+{
+  const banner = el('div', 'Çevrimdışısın; son kayıtlı veriler gösteriliyor.', 'offline-banner');
+  banner.setAttribute('role', 'status'); banner.hidden = navigator.onLine !== false;
+  document.body.prepend(banner);
+  const sync = () => { banner.hidden = navigator.onLine; };
+  window.addEventListener('online', sync); window.addEventListener('offline', sync);
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
