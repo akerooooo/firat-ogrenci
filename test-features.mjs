@@ -139,3 +139,18 @@ console.log('Özellik testleri başarılı: Türkiye saati, filtreler, güvenli 
   assert.equal(r.gidis.seferler[0].etiket, 'yarın 08:00');
   assert.deepEqual(nextDepartures({}, new Date()).gidis.seferler, []);
 }
+import { RESMI_TATILLER, holidayName, monthHasDays, shareText, weekDays } from './model.mjs';
+assert.equal(holidayName('2027-01-01'), 'Yılbaşı');
+assert.equal(holidayName('2027-03-10'), 'Ramazan Bayramı (2. gün)');
+assert.equal(holidayName('2027-05-17'), 'Kurban Bayramı (2. gün)');
+assert.equal(holidayName('2027-10-29'), 'Cumhuriyet Bayramı');
+assert.equal(holidayName('2027-02-03'), '');
+assert.ok(Object.keys(RESMI_TATILLER).every(d => /^2027-\d\d-\d\d$/.test(d)));
+assert.equal(monthHasDays({ '2026-12-02': {} }, '2026-12-20'), true);
+assert.equal(monthHasDays({ '2026-12-02': {} }, '2027-01-02'), false);
+assert.equal(monthHasDays(undefined, '2027-01-02'), false);
+assert.deepEqual(weekDays('2026-12-02'), ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06']);
+assert.equal(weekDays('2026-12-06')[0], '2026-11-30');
+assert.equal(shareText('2026-12-02', [{ ad: 'Tavuk Haşlama' }, { ad: 'Pirinç Pilavı' }], { kahvalti: ['Peynir', { ad: 'Zeytin' }], aksam: [] }, 'https://x.test/'),
+  '🍽️ 2 Aralık Çarşamba menüsü\nÜniversite (öğle): Tavuk Haşlama, Pirinç Pilavı\nKYK kahvaltı: Peynir, Zeytin\nhttps://x.test/');
+assert.equal(shareText('2026-12-02', [], {}, ''), '🍽️ 2 Aralık Çarşamba menüsü');

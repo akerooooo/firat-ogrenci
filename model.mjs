@@ -69,3 +69,36 @@ export function nextDepartures(route, now = new Date(), count = 2) {
   }
   return out;
 }
+// Resmî tatiller (Aralık 2026 - 2027). Arife yarım günleri dahil değildir.
+// Dinî bayramlar Diyanet takvimine göredir: Ramazan Bayramı 9-11 Mart 2027, Kurban Bayramı 16-19 Mayıs 2027.
+export const RESMI_TATILLER = {
+  '2027-01-01': 'Yılbaşı',
+  '2027-03-09': 'Ramazan Bayramı (1. gün)', '2027-03-10': 'Ramazan Bayramı (2. gün)', '2027-03-11': 'Ramazan Bayramı (3. gün)',
+  '2027-04-23': 'Ulusal Egemenlik ve Çocuk Bayramı',
+  '2027-05-01': 'Emek ve Dayanışma Günü',
+  '2027-05-16': 'Kurban Bayramı (1. gün)', '2027-05-17': 'Kurban Bayramı (2. gün)', '2027-05-18': 'Kurban Bayramı (3. gün)', '2027-05-19': 'Kurban Bayramı (4. gün) ve Atatürk\'ü Anma, Gençlik ve Spor Bayramı',
+  '2027-07-15': 'Demokrasi ve Milli Birlik Günü',
+  '2027-08-30': 'Zafer Bayramı',
+  '2027-10-29': 'Cumhuriyet Bayramı'
+};
+export const holidayName = day => RESMI_TATILLER[day] || '';
+export function monthHasDays(gunler, day) {
+  const prefix = String(day).slice(0, 7);
+  return Object.keys(gunler || {}).some(key => key.startsWith(prefix));
+}
+export function shareText(day, okulDishes = [], kykMenu = {}, url = '') {
+  const names = list => (list || []).map(x => typeof x === 'string' ? x : x?.ad).filter(Boolean).join(', ');
+  const title = new Date(`${day}T12:00:00Z`).toLocaleDateString('tr-TR', { timeZone: 'Europe/Istanbul', day: 'numeric', month: 'long', weekday: 'long' });
+  const lines = [`🍽️ ${title} menüsü`];
+  const okul = names(okulDishes), kahvalti = names(kykMenu?.kahvalti), aksam = names(kykMenu?.aksam);
+  if (okul) lines.push(`Üniversite (öğle): ${okul}`);
+  if (kahvalti) lines.push(`KYK kahvaltı: ${kahvalti}`);
+  if (aksam) lines.push(`KYK akşam: ${aksam}`);
+  if (url) lines.push(url);
+  return lines.join('\n');
+}
+// Pazartesi-Pazar: verilen günün haftası.
+export function weekDays(day) {
+  const weekday = (new Date(`${day}T12:00:00Z`).getUTCDay() + 6) % 7;
+  return Array.from({ length: 7 }, (_, i) => shiftDay(day, i - weekday));
+}
