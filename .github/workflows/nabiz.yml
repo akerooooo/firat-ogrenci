@@ -1,0 +1,43 @@
+name: Nabız
+# GitHub'ın cron zamanlayıcısı yoğunlukta saatlerce gecikebiliyor (8-18 saat görüldü).
+# Bu iş akışı kendi içinde döngüyle ~20 dakikada bir "Verileri güncelle" akışını tetikler.
+on:
+  workflow_dispatch:
+  schedule:
+    # Zincir bir şekilde koparsa yeniden başlatmak için yedek zamanlayıcı.
+    - cron: '23 */3 * * *'
+permissions:
+  contents: read
+  actions: write
+# Aynı anda tek döngü çalışır; yenisi sıraya girer ve öncekinin bitmesini bekler.
+concurrency:
+  group: nabiz
+  cancel-in-progress: false
+jobs:
+  nabiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: 20 dakikada bir güncellemeyi tetikle
+        run: |
+          # Toplam süre ~5 sa 40 dk (timeout 350 dk'nın altında kalır).
+          bitis=$(( $(date +%s) + 340 * 60 ))
+          while [ "$(date +%s)" -lt "$bitis" ]; do
+            # Zaten sırada/çalışan bir güncelleme varsa yenisini başlatma.
+            say=$(gh run list --workflow scrape.yml --limit 20 --json status \
+              --jq '[.[] | select(.status=="queued" or .status=="in_progress")] | length' 2>/dev/null || echo 0)
+            if [ "${say:-0}" -eq 0 ]; then
+              gh workflow run scrape.yml --ref main || echo "tetikleme başarısız, devam ediliyor"
+            else
+              echo "Güncelleme zaten sırada/çalışıyor, atlandı"
+            fi
+            # Bir sonraki tur süreye sığmıyorsa şimdi bitir; zincir adımı zaman aşımına kalmasın.
+            [ $(( $(date +%s) + 1200 )) -ge "$bitis" ] && break
+            sleep 1200
+          done
+      - name: Zinciri sürdür (kendini yeniden tetikle)
+        if: always()
+        run: gh workflow run nabiz.yml --ref main || true

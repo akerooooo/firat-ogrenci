@@ -13,7 +13,7 @@ Varsayılan koyu turuncu tema; kalıcı açık/koyu tema seçimi, mobil düzen, 
 
 ## Güncelleme
 
-GitHub Actions her saatin 07 ve 37. dakikasında kaynakları kontrol edip siteyi yayımlar. GitHub zamanlamasında gecikmeler olabilir. Açık sayfa 30 dakikada bir kayıtları tekrar okur. Elle yenileme düğmesi yoktur.
+GitHub'ın cron zamanlayıcısı saatlerce gecikebildiği için "Nabız" iş akışı yaklaşık 20 dakikada bir "Verileri güncelle" akışını tetikleyip siteyi yayımlar. Zincir koparsa 3 saatte bir çalışan zamanlayıcı Nabız'ı yeniden başlatır. İlk başlatma için Actions → Nabız → Run workflow kullanılır. Açık sayfa 30 dakikada bir kayıtları tekrar okur. Elle yenileme düğmesi yoktur.
 
 Duyurular kaldırıldı; duyuru ve bölüm listeleri artık toplanmaz ve yayımlanan siteye dahil edilmez. Üniversite yemek menüsüne yerelden erişiliyor, GitHub bulutlarından bağlantı zaman aşımı alınıyor. Üniversite menüsü için kesintisiz otomatik tazelik henüz doğrulanmış değildir. Hatalarda kayıtlar korunur, kaynak başına son başarı ve hata durumu `data/durum.json` içinde ve arayüzde gösterilir. KYK yemekleri aynı zamanlayıcıyla, otobüs tarifeleri Türkiye takvimine göre günde yalnızca bir kez kontrol edilir.
 
