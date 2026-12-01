@@ -1,7 +1,193 @@
 {
   "donem": "2026-2027",
-  "kaynakAdi": "Fırat Üniversitesi 2026-2027 Eğitim-Öğretim Yılı Genel Akademik Takvimi",
+  "kaynakAdi": "Fırat Üniversitesi Genel Akademik Takvim",
   "kaynak": "https://www.firat.edu.tr/documents/1793974235.pdf",
   "kontrol": "2026-12-01",
-  "etkinlikler": []
+  "etkinlikler": [
+    {
+      "ad": "Güz ders kayıtları ve katkı payı ödemesi",
+      "baslangic": "2026-09-11",
+      "bitis": "2026-09-17",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz danışman ders kaydı onayı",
+      "baslangic": "2026-09-11",
+      "bitis": "2026-09-20",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz dönemi dersleri",
+      "baslangic": "2026-09-21",
+      "bitis": "2026-12-31",
+      "tur": "ders"
+    },
+    {
+      "ad": "Güz ders ekle-bırak",
+      "baslangic": "2026-09-30",
+      "bitis": "2026-10-02",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz mazeretli ders kaydı son gün",
+      "baslangic": "2026-10-02",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz geçici izin başvurusu son gün",
+      "baslangic": "2026-10-09",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Cumhuriyet Bayramı tatili",
+      "baslangic": "2026-10-28",
+      "bitis": "2026-10-29",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Yılbaşı tatili",
+      "baslangic": "2027-01-01",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Güz yarıyıl sonu sınavları",
+      "baslangic": "2027-01-04",
+      "bitis": "2027-01-17",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Güz bütünleme sınavları",
+      "baslangic": "2027-01-25",
+      "bitis": "2027-01-31",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar ders kayıtları ve katkı payı ödemesi",
+      "baslangic": "2027-02-01",
+      "bitis": "2027-02-04",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Bahar danışman ders kaydı onayı",
+      "baslangic": "2027-02-01",
+      "bitis": "2027-02-07",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz %10 başarı listelerinin ilanı",
+      "baslangic": "2027-02-04",
+      "tur": "diger"
+    },
+    {
+      "ad": "Güz tek ders sınavı",
+      "baslangic": "2027-02-05",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Güz azami süre ek sınavları (1.)",
+      "baslangic": "2027-02-08",
+      "bitis": "2027-02-14",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar dönemi dersleri",
+      "baslangic": "2027-02-08",
+      "bitis": "2027-05-30",
+      "tur": "ders"
+    },
+    {
+      "ad": "Bahar ders ekle-bırak",
+      "baslangic": "2027-02-17",
+      "bitis": "2027-02-19",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Bahar mazeretli ders kaydı son gün",
+      "baslangic": "2027-02-19",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Güz azami süre ek sınavları (2.)",
+      "baslangic": "2027-02-22",
+      "bitis": "2027-02-28",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar geçici izin başvurusu son gün",
+      "baslangic": "2027-02-26",
+      "tur": "kayit"
+    },
+    {
+      "ad": "Ramazan Bayramı tatili",
+      "baslangic": "2027-03-08",
+      "bitis": "2027-03-11",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Ulusal Egemenlik ve Çocuk Bayramı",
+      "baslangic": "2027-04-23",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Emek ve Dayanışma Günü",
+      "baslangic": "2027-05-01",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Kurban Bayramı tatili",
+      "baslangic": "2027-05-15",
+      "bitis": "2027-05-19",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Atatürk’ü Anma, Gençlik ve Spor Bayramı",
+      "baslangic": "2027-05-19",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Bahar yarıyıl sonu sınavları",
+      "baslangic": "2027-05-31",
+      "bitis": "2027-06-13",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar bütünleme sınavları",
+      "baslangic": "2027-06-21",
+      "bitis": "2027-06-27",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Mezuniyet sınavı",
+      "baslangic": "2027-07-05",
+      "bitis": "2027-07-06",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar %10 başarı listelerinin ilanı",
+      "baslangic": "2027-07-09",
+      "tur": "diger"
+    },
+    {
+      "ad": "Demokrasi ve Milli Birlik Günü",
+      "baslangic": "2027-07-15",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Zafer Bayramı",
+      "baslangic": "2027-08-30",
+      "tur": "tatil"
+    },
+    {
+      "ad": "Bahar azami süre ek sınavları (1.)",
+      "baslangic": "2027-09-13",
+      "bitis": "2027-09-19",
+      "tur": "sinav"
+    },
+    {
+      "ad": "Bahar azami süre ek sınavları (2.)",
+      "baslangic": "2027-09-27",
+      "bitis": "2027-10-03",
+      "tur": "sinav"
+    }
+  ]
 }
