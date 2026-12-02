@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-02T11:21:17.015Z",
+ "sonDeneme": "2026-12-02T11:41:21.011Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-02T11:21:17.015Z",
+   "sonDeneme": "2026-12-02T11:41:21.011Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-02T11:21:17.015Z"
+   "sonBasari": "2026-12-02T11:41:21.011Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-02T11:21:17.015Z",
+   "sonDeneme": "2026-12-02T11:41:21.011Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-02T11:21:17.015Z"
+   "sonBasari": "2026-12-02T11:41:21.011Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026 -> HTTP 404",
-   "sonDeneme": "2026-12-02T11:21:17.015Z",
-   "sonBasari": "2026-12-02T11:21:17.015Z"
+   "sonDeneme": "2026-12-02T11:41:21.011Z",
+   "sonBasari": "2026-12-02T11:41:21.011Z"
   }
  }
 }
