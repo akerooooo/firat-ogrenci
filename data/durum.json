@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-02T06:40:28.403Z",
+ "sonDeneme": "2026-12-02T07:00:35.765Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-02T06:40:28.403Z",
+   "sonDeneme": "2026-12-02T07:00:35.765Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-02T06:40:28.403Z"
+   "sonBasari": "2026-12-02T07:00:35.765Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-02T06:40:28.403Z",
+   "sonDeneme": "2026-12-02T07:00:35.765Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-02T06:40:28.403Z"
+   "sonBasari": "2026-12-02T07:00:35.765Z"
   },
   "otobus": {
    "durum": "ok",
@@ -22,9 +22,9 @@
   },
   "kyk": {
    "durum": "ok",
-   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026 -> HTTP 404 · kykyemekliste: kykyemekliste.com: UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted addresses: 104.21.53.239:443, timeout: 10000ms)",
-   "sonDeneme": "2026-12-02T06:40:28.403Z",
-   "sonBasari": "2026-12-02T06:40:28.403Z"
+   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026 -> HTTP 404",
+   "sonDeneme": "2026-12-02T07:00:35.765Z",
+   "sonBasari": "2026-12-02T07:00:35.765Z"
   }
  }
 }
