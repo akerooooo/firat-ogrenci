@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03T07:24:39.625Z",
+ "guncelleme": "2026-12-03T07:44:44.574Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -76,8 +76,8 @@
    },
    {
     "tur": "Yardımcı Yemek",
-    "ad": "Pirinç Pilavı",
-    "kcal": 326
+    "ad": "Ankara Tava",
+    "kcal": 400
    },
    {
     "tur": "Eşlikçi",
@@ -86,8 +86,8 @@
    },
    {
     "tur": "Tamamlayıcı",
-    "ad": "Meyve",
-    "kcal": 60
+    "ad": "Ayran",
+    "kcal": 72
    }
   ]
  }
