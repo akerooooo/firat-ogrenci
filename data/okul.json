@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T20:50:40.475Z",
+ "guncelleme": "2026-12-04T21:10:43.778Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -88,6 +88,116 @@
     "tur": "Tamamlayıcı",
     "ad": "Ayran",
     "kcal": 72
+   }
+  ],
+  "2026-12-07": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Çiftlik Kebabı",
+    "kcal": 326
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Yayla Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tulumba",
+    "kcal": 430
+   }
+  ],
+  "2026-12-08": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Fırında Tavuk Pirzola",
+    "kcal": 385
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Tavuk Suyu Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2026-12-09": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Taze Fasulye",
+    "kcal": 222
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Ezogelin Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tahin Helva",
+    "kcal": 212
+   }
+  ],
+  "2026-12-10": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Terbiyeli Köfte",
+    "kcal": 231
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Makarna",
+    "kcal": 355
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Domates Çorba",
+    "kcal": 20
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "İrmik Tatlı",
+    "kcal": 524
+   }
+  ],
+  "2026-12-11": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Bezelye",
+    "kcal": 298
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mercimek Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Meyve",
+    "kcal": 60
    }
   ]
  }
