@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-05T07:32:06.583Z",
+  "guncelleme": "2026-12-05T07:52:11.113Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -30,16 +30,19 @@
       "kcal": "120"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KampüsCepte"
-    },
     "aksam": [
      "Mercimek çorbası / Şehriye çorbası",
      "Fırında tavuk biftek / Mücver / Etli dolma",
      "Soslu makarna",
      "Mevsim salata"
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Kaşarlı Omlet | Sosis Kızartma | Dere Otlu Poğaça | Beyaz Peynir"
+    },
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KampüsCepte"
+    }
    },
    "2026-12-02": {
     "kahvalti": [
@@ -60,10 +63,6 @@
       "kcal": "120"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
       "ad": "Tarhana Çorbası / Yayla Çorbası",
@@ -81,7 +80,15 @@
       "ad": "Baklava",
       "kcal": "285"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Haşlanmış Yumurta | Patates Kavurması | Simit | Beyaz Peynir",
+     "aksam": "Tarhana Çorbası | Etli Kuru Fasulye | Gökkuşağı Pirinç Pilavı | Baklava"
+    },
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    }
    },
    "2026-12-03": {
     "kahvalti": [
@@ -102,10 +109,6 @@
       "kcal": "20"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
       "ad": "Domates Çorbası / Düğün Çorbası",
@@ -123,7 +126,15 @@
       "ad": "Mevsim Salata",
       "kcal": "60"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Sucuklu Yumurta | Milföy Börek | Kaşar Peyniri | Mevsim Sebzeleri Söğüş",
+     "aksam": "Domates Çorbası | Fırında Dizme Köfte | Şehriyeli Bulgur Pilavı | Mevsim Salata"
+    },
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    }
    },
    "2026-12-04": {
     "kahvalti": [
@@ -144,10 +155,6 @@
       "kcal": "120"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
       "ad": "Ezogelin Çorbası / Tutmaç Çorbası",
@@ -165,7 +172,15 @@
       "ad": "Haydari",
       "kcal": "140"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Haşlanmış Yumurta | Patates Kızartması | Karışık Pizza | Beyaz Peynir",
+     "aksam": "Ezogelin Çorbası | Tavuk Tantuni | Soslu Makarna | Haydari"
+    },
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    }
    },
    "2026-12-05": {
     "kahvalti": [
@@ -186,10 +201,6 @@
       "kcal": "38"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
       "ad": "Terbiyeli Sebze Çorbası",
@@ -207,9 +218,21 @@
       "ad": "Cacık",
       "kcal": "120"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Peynirli Omlet | Karışık Kızartma | Simit | Labne Peynir",
+     "aksam": "Terbiyeli Sebze Çorbası | Orman Kebabı | Şehriyeli Pirinç Pilavı | Cacık"
+    }
    },
    "2026-12-06": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Sosis kızartma",
+     "Peynirli börek",
+     "Reçel",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
     "aksam": [
      {
       "ad": "Mercimek Çorbası / Ayran Aşı Çorbası",
@@ -228,18 +251,12 @@
       "kcal": "93 / 72"
      }
     ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
+    "ozet": {
+     "aksam": "Mercimek Çorbası | Fırında Tavuk Pirzola | Şehriyeli Bulgur Pilavı | Mandalina"
     },
-    "kahvalti": [
-     "Haşlanmış yumurta",
-     "Sosis kızartma",
-     "Peynirli börek",
-     "Reçel",
-     "Siyah / yeşil zeytin",
-     "Çay"
-    ]
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte"
+    }
    },
    "2026-12-07": {
     "kahvalti": [
