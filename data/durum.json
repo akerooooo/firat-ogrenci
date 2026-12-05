@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-05T18:53:44.095Z",
+ "sonDeneme": "2026-12-05T18:56:06.845Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-05T18:53:44.095Z",
+   "sonDeneme": "2026-12-05T18:56:06.845Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-05T18:53:44.095Z"
+   "sonBasari": "2026-12-05T18:56:06.845Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-05T18:53:44.095Z",
+   "sonDeneme": "2026-12-05T18:56:06.845Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-05T18:53:44.095Z"
+   "sonBasari": "2026-12-05T18:56:06.845Z"
   },
   "otobus": {
    "durum": "ok",
@@ -22,9 +22,9 @@
   },
   "kyk": {
    "durum": "ok",
-   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: www.kykyurtmenu.com: TimeoutError · The operation was aborted due to timeout",
-   "sonDeneme": "2026-12-05T18:53:44.095Z",
-   "sonBasari": "2026-12-05T18:53:44.095Z"
+   "hata": null,
+   "sonDeneme": "2026-12-05T18:56:06.845Z",
+   "sonBasari": "2026-12-05T18:56:06.845Z"
   }
  }
 }
