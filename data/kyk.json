@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-05T07:52:11.113Z",
+  "guncelleme": "2026-12-05T08:12:10.437Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -40,7 +40,6 @@
      "kahvalti": "Kaşarlı Omlet | Sosis Kızartma | Dere Otlu Poğaça | Beyaz Peynir"
     },
     "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
      "aksam": "KampüsCepte"
     }
    },
@@ -84,10 +83,6 @@
     "ozet": {
      "kahvalti": "Haşlanmış Yumurta | Patates Kavurması | Simit | Beyaz Peynir",
      "aksam": "Tarhana Çorbası | Etli Kuru Fasulye | Gökkuşağı Pirinç Pilavı | Baklava"
-    },
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
     }
    },
    "2026-12-03": {
@@ -130,10 +125,6 @@
     "ozet": {
      "kahvalti": "Sucuklu Yumurta | Milföy Börek | Kaşar Peyniri | Mevsim Sebzeleri Söğüş",
      "aksam": "Domates Çorbası | Fırında Dizme Köfte | Şehriyeli Bulgur Pilavı | Mevsim Salata"
-    },
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
     }
    },
    "2026-12-04": {
@@ -176,10 +167,6 @@
     "ozet": {
      "kahvalti": "Haşlanmış Yumurta | Patates Kızartması | Karışık Pizza | Beyaz Peynir",
      "aksam": "Ezogelin Çorbası | Tavuk Tantuni | Soslu Makarna | Haydari"
-    },
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
     }
    },
    "2026-12-05": {
