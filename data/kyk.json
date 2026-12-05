@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-05T13:53:01.152Z",
+  "guncelleme": "2026-12-05T14:13:03.458Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -213,12 +213,22 @@
    },
    "2026-12-06": {
     "kahvalti": [
-     "Haşlanmış yumurta",
-     "Sosis kızartma",
-     "Peynirli börek",
-     "Reçel",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Haşlanmış Yumurta",
+      "kcal": "70"
+     },
+     {
+      "ad": "Sosis Kızartma",
+      "kcal": "330"
+     },
+     {
+      "ad": "Peynirli Börek",
+      "kcal": "300"
+     },
+     {
+      "ad": "Reçel Çeşitleri",
+      "kcal": "90"
+     }
     ],
     "aksam": [
      {
@@ -242,10 +252,32 @@
      "aksam": "Mercimek Çorbası | Fırında Tavuk Pirzola | Şehriyeli Bulgur Pilavı | Mandalina"
     },
     "kaynaklar": {
-     "kahvalti": "KampüsCepte"
+     "kahvalti": "KYK Yemek Listesi"
     }
    },
    "2026-12-07": {
+    "kahvalti": [
+     {
+      "ad": "Sade Omlet",
+      "kcal": "115"
+     },
+     {
+      "ad": "Patates Salatası",
+      "kcal": "140"
+     },
+     {
+      "ad": "Zeytinli / Peynirli Açma",
+      "kcal": "290 / 290"
+     },
+     {
+      "ad": "Beyaz Peynir",
+      "kcal": "120"
+     }
+    ],
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    },
     "aksam": [
      {
       "ad": "Şehriye Çorbası / Yayla Çorbası",
@@ -263,21 +295,31 @@
       "ad": "Browni / Yoğurt",
       "kcal": "280"
      }
-    ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
-    },
-    "kahvalti": [
-     "Sade omlet",
-     "Patates salatası",
-     "Zeytinli / peynirli açma",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
     ]
    },
    "2026-12-08": {
+    "kahvalti": [
+     {
+      "ad": "Haşlanmış Yumurta",
+      "kcal": "70"
+     },
+     {
+      "ad": "Kek",
+      "kcal": "330"
+     },
+     {
+      "ad": "Beyaz Peynir",
+      "kcal": "120"
+     },
+     {
+      "ad": "Mevsim Sebzeleri Söğüş",
+      "kcal": "20"
+     }
+    ],
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    },
     "aksam": [
      {
       "ad": "Tarhana Çorbası / Mercimek Çorbası",
@@ -295,23 +337,31 @@
       "ad": "Yoğurt",
       "kcal": "120"
      }
-    ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
-    },
-    "kahvalti": [
-     "Haşlanmış yumurta",
-     "Mevsim sebzeleri söğüş",
-     "Kek",
-     "Bal",
-     "Tereyağı",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
     ]
    },
    "2026-12-09": {
+    "kahvalti": [
+     {
+      "ad": "Menemen",
+      "kcal": "148"
+     },
+     {
+      "ad": "Patates Kızartması",
+      "kcal": "300"
+     },
+     {
+      "ad": "Milföy Börek",
+      "kcal": "260"
+     },
+     {
+      "ad": "Beyaz Peynir",
+      "kcal": "120"
+     }
+    ],
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    },
     "aksam": [
      {
       "ad": "Mısır Çorbası / Yayla Çorbası",
@@ -329,21 +379,31 @@
       "ad": "Baklava",
       "kcal": "285"
      }
-    ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
-    },
-    "kahvalti": [
-     "Menemen",
-     "Patates kızartma",
-     "Milföy börek",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
     ]
    },
    "2026-12-10": {
+    "kahvalti": [
+     {
+      "ad": "Haşlanmış Yumurta",
+      "kcal": "70"
+     },
+     {
+      "ad": "Salçalı Sosis",
+      "kcal": null
+     },
+     {
+      "ad": "Sade Poğaça",
+      "kcal": "292"
+     },
+     {
+      "ad": "Kaşar Peyniri",
+      "kcal": "140"
+     }
+    ],
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    },
     "aksam": [
      {
       "ad": "Mercimek Çorbası",
@@ -361,18 +421,6 @@
       "ad": "Mevsim Salata",
       "kcal": "60"
      }
-    ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
-    },
-    "kahvalti": [
-     "Haşlanmış yumurta",
-     "Salçalı sosis",
-     "Sade poğaça",
-     "Kaşar peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
     ]
    },
    "2026-12-11": {
