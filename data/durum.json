@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-06T21:17:37.900Z",
+ "sonDeneme": "2026-12-06T21:37:40.928Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-06T21:17:37.900Z",
-   "durum": "hata",
-   "hata": "https://kygm.gsb.gov.tr/Ajax/gettesis.aspx?il=elazig&plaka_kodu=23 -> HTTP 500",
-   "sonBasari": "2026-12-06T20:57:37.365Z"
-  },
-  "okul": {
-   "sonDeneme": "2026-12-06T21:17:37.900Z",
+   "sonDeneme": "2026-12-06T21:37:40.928Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-06T21:17:37.900Z"
+   "sonBasari": "2026-12-06T21:37:40.928Z"
+  },
+  "okul": {
+   "sonDeneme": "2026-12-06T21:37:40.928Z",
+   "durum": "ok",
+   "hata": null,
+   "sonBasari": "2026-12-06T21:37:40.928Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-06T21:17:37.900Z",
-   "sonBasari": "2026-12-06T21:17:37.900Z"
+   "sonDeneme": "2026-12-06T21:37:40.928Z",
+   "sonBasari": "2026-12-06T21:37:40.928Z"
   }
  }
 }
