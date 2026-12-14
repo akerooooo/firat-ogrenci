@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T04:44:07.023Z",
+ "guncelleme": "2026-12-14T05:04:07.554Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -200,10 +200,115 @@
     "kcal": 60
    }
   ],
-  "2026-12-14": [],
-  "2026-12-15": [],
-  "2026-12-16": [],
-  "2026-12-17": [],
-  "2026-12-18": []
+  "2026-12-14": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Zeytinyağlı Barbunya",
+    "kcal": 267
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Ankara Tava",
+    "kcal": 400
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mevsim Salata",
+    "kcal": 123
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Ayran",
+    "kcal": 72
+   }
+  ],
+  "2026-12-15": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Misket Köfte",
+    "kcal": 303
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Yayla Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tahin Helva",
+    "kcal": 212
+   }
+  ],
+  "2026-12-16": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Tavuk Kavurma",
+    "kcal": 385
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Makarna",
+    "kcal": 355
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Döğme Çorba",
+    "kcal": 184
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2026-12-17": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Kuru Fasulye",
+    "kcal": 336
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Turşu",
+    "kcal": 22
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Meyve",
+    "kcal": 60
+   }
+  ],
+  "2026-12-18": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Patlıcan Oturtma",
+    "kcal": 201
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Tarhana Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Cacık",
+    "kcal": 131
+   }
+  ]
  }
 }
