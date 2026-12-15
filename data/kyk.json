@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-15T07:28:15.853Z",
+  "guncelleme": "2026-12-15T07:48:18.805Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -669,55 +669,11 @@
      }
     ],
     "ozet": {
+     "kahvalti": "Haşlanmış Yumurta | Sosis Kızartma | Simit | Beyaz Peynir",
      "aksam": "Tarhana Çorbası | Fırında Tavuk | Soslu Makarna | Şekerpare"
-    },
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi"
     }
    },
    "2026-12-17": {
-    "kahvalti": [
-     {
-      "ad": "Haşlanmış Yumurta",
-      "kcal": "70"
-     },
-     {
-      "ad": "Patates Kızartması",
-      "kcal": "300"
-     },
-     {
-      "ad": "Sade Poğaça",
-      "kcal": "292"
-     },
-     {
-      "ad": "Krem Peynir",
-      "kcal": "48"
-     }
-    ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
-    "aksam": [
-     {
-      "ad": "Mercimek Çorba / Ayran Aşı Çorba",
-      "kcal": "140 / 150"
-     },
-     {
-      "ad": "Fırında Tavuk Biftek / Mücver / Etli Dolma",
-      "kcal": "320 / 240 / 270"
-     },
-     {
-      "ad": "Şehriyeli Bulgur Pilavı",
-      "kcal": "280"
-     },
-     {
-      "ad": "Ayran / Meyve Suyu",
-      "kcal": "74 / 100"
-     }
-    ]
-   },
-   "2026-12-18": {
     "kahvalti": [
      {
       "ad": "Sade Omlet",
@@ -728,46 +684,172 @@
       "kcal": null
      },
      {
-      "ad": "Patates Kavurması",
-      "kcal": "180"
+      "ad": "Zeytinli / Ispanaklı Börek",
+      "kcal": "290 / 300"
      },
      {
-      "ad": "Labne Peynir",
-      "kcal": "38"
+      "ad": "Krem Peynir",
+      "kcal": "48"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
-      "ad": "Mercimek Çorba / Şehriye Çorba",
-      "kcal": "140 / 227"
+      "ad": "Tarhana Çorba / Domates Çorba",
+      "kcal": "150 / 75"
      },
      {
-      "ad": "Çıtır Tavuk / Ispanak Kavurma / Güveç",
-      "kcal": "600 / 170 / 200"
+      "ad": "Tavuk Tantuni / Taze Fasülye / Karnıyarık",
+      "kcal": "458 / 100 / 250"
      },
      {
-      "ad": "Sade Pirinç Pilavı",
-      "kcal": "221"
+      "ad": "Soslu Makarna",
+      "kcal": "310"
      },
      {
-      "ad": "Browni",
-      "kcal": "280"
+      "ad": "Helva",
+      "kcal": "152"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Sade Omlet | Salçalı Sosis | Zeytinli | Krem Peynir",
+     "aksam": "Tarhana Çorba | Tavuk Tantuni | Soslu Makarna | Helva"
+    }
    },
-   "2026-12-19": {
+   "2026-12-18": {
     "kahvalti": [
      {
       "ad": "Peynirli Omlet",
       "kcal": "205"
      },
      {
+      "ad": "Salçalı Sosis",
+      "kcal": null
+     },
+     {
       "ad": "Patates Kavurması",
       "kcal": "180"
+     },
+     {
+      "ad": "Zeytinli / Peynirli Açma",
+      "kcal": "290 / 290"
+     }
+    ],
+    "aksam": [
+     {
+      "ad": "Mercimek Çorba / Yayla Çorba",
+      "kcal": "140 / 118"
+     },
+     {
+      "ad": "Kuşbaşılı Patlıcan Kebabı / Tavuk Kavurma / Bezelye Yemeği",
+      "kcal": "320 / 310 / 180"
+     },
+     {
+      "ad": "Soslu Makarna",
+      "kcal": "310"
+     },
+     {
+      "ad": "Havuç Tarator",
+      "kcal": "150"
+     }
+    ],
+    "ozet": {
+     "kahvalti": "Peynirli Omlet | Salçalı Sosis | Patates Kavurması | Zeytinli",
+     "aksam": "Mercimek Çorba | Kuşbaşılı Patlıcan Kebabı | Soslu Makarna | Havuç Tarator"
+    }
+   },
+   "2026-12-19": {
+    "kahvalti": [
+     {
+      "ad": "Kaşarlı Omlet",
+      "kcal": "215"
+     },
+     {
+      "ad": "Patates Kavurması",
+      "kcal": "180"
+     },
+     {
+      "ad": "Karışık Pizza",
+      "kcal": "280"
+     },
+     {
+      "ad": "Zeytinli / Peynirli Açma",
+      "kcal": "290 / 290"
+     }
+    ],
+    "aksam": [
+     {
+      "ad": "Ezogelin Çorba / Tutmaç Çorba",
+      "kcal": "114 / 181"
+     },
+     {
+      "ad": "Soslu Fırında Tavuk / Mevsim Türlü / Etli Nohutlu Mantı",
+      "kcal": "250 / 104 / 420"
+     },
+     {
+      "ad": "Makarna Salatası",
+      "kcal": "140"
+     },
+     {
+      "ad": "Cacık",
+      "kcal": "120"
+     }
+    ],
+    "ozet": {
+     "kahvalti": "Kaşarlı Omlet | Patates Kavurması | Karışık Pizza | Zeytinli",
+     "aksam": "Ezogelin Çorba | Soslu Fırında Tavuk | Makarna Salatası | Cacık"
+    }
+   },
+   "2026-12-20": {
+    "kahvalti": [
+     {
+      "ad": "Peynirli Omlet",
+      "kcal": "205"
+     },
+     {
+      "ad": "Salçalı Sosis",
+      "kcal": null
+     },
+     {
+      "ad": "Simit",
+      "kcal": "292"
+     },
+     {
+      "ad": "Krem Peynir",
+      "kcal": "48"
+     }
+    ],
+    "aksam": [
+     {
+      "ad": "Terbiyeli Sebze Çorba / Şehriye Çorba",
+      "kcal": "112 / 227"
+     },
+     {
+      "ad": "Tavuk Döner / Karışık Sebze Graten",
+      "kcal": "350 / 240"
+     },
+     {
+      "ad": "Erişte Pilav",
+      "kcal": "310"
+     },
+     {
+      "ad": "Browni",
+      "kcal": "280"
+     }
+    ],
+    "ozet": {
+     "kahvalti": "Peynirli Omlet | Salçalı Sosis | Simit | Krem Peynir",
+     "aksam": "Terbiyeli Sebze Çorba | Tavuk Döner | Erişte Pilav | Browni"
+    }
+   },
+   "2026-12-21": {
+    "kahvalti": [
+     {
+      "ad": "Menemen",
+      "kcal": "148"
+     },
+     {
+      "ad": "Karışık Kızartma",
+      "kcal": "300"
      },
      {
       "ad": "Domates Salatalık",
@@ -778,104 +860,48 @@
       "kcal": "290 / 290"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
     "aksam": [
      {
       "ad": "Dövme Çorba / Ayran Aşı Çorba",
       "kcal": "160 / 150"
      },
      {
-      "ad": "Ekmek Arası Köfte / Tavuk Sote / Yoğurtlu Mantı",
-      "kcal": "380 / 230 / 380"
+      "ad": "Hamburger Köfte + Patates / Tavuk Burger / Ispanak Kavurma",
+      "kcal": "652 / 320 / 170"
      },
      {
-      "ad": "Nohutlu Pirinç Pilavı",
-      "kcal": "280"
+      "ad": "Sade Pirinç Pilavı",
+      "kcal": "221"
      },
      {
-      "ad": "Haydari",
-      "kcal": "140"
+      "ad": "Cacık",
+      "kcal": "120"
      }
-    ]
+    ],
+    "ozet": {
+     "kahvalti": "Menemen | Karışık Kızartma | Domates Salatalık | Zeytinli",
+     "aksam": "Dövme Çorba | Hamburger Köfte + Patates | Sade Pirinç Pilavı | Cacık"
+    }
    },
-   "2026-12-20": {
+   "2026-12-22": {
     "kahvalti": [
      {
-      "ad": "Kaşarlı Omlet",
-      "kcal": "215"
+      "ad": "Menemen",
+      "kcal": "148"
      },
      {
-      "ad": "Salçalı Sosis",
-      "kcal": null
+      "ad": "Karışık Kızartma",
+      "kcal": "300"
      },
      {
-      "ad": "Zeytinli / Peynirli Açma",
-      "kcal": "290 / 290"
+      "ad": "Peynirli / Ispanaklı Börek",
+      "kcal": "450 / 300"
      },
      {
       "ad": "Krem Peynir",
       "kcal": "48"
      }
     ],
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
-    },
-    "aksam": [
-     {
-      "ad": "Sebze Çorba / Mercimek Çorba",
-      "kcal": "95 / 140"
-     },
-     {
-      "ad": "Patlıcan Parmak Kebap / Yoğurtlu Mantı / Tavuk Baget Kızartma",
-      "kcal": "380"
-     },
-     {
-      "ad": "Nohutlu Pirinç Pilavı",
-      "kcal": "280"
-     },
-     {
-      "ad": "Havuç Tarator",
-      "kcal": "150"
-     }
-    ]
-   },
-   "2026-12-21": {
-    "aksam": [
-     {
-      "ad": "Mercimek Çorba / Yayla Çorba",
-      "kcal": "140 / 118"
-     },
-     {
-      "ad": "Orman Kebap / Ispanak Yemeği / Şinitzel",
-      "kcal": "330 / 230 / 330"
-     },
-     {
-      "ad": "Sebzeli Bulgur Pilavı",
-      "kcal": "240"
-     },
-     {
-      "ad": "Haydari",
-      "kcal": "140"
-     }
-    ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
-    },
-    "kahvalti": [
-     "Kaşarlı omlet",
-     "Salçalı sosis",
-     "Zeytinli / peynirli açma",
-     "Labne peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
-    ]
-   },
-   "2026-12-22": {
     "aksam": [
      {
       "ad": "Ezogelin Çorba / Sebze Çorba",
@@ -894,18 +920,14 @@
       "kcal": "120"
      }
     ],
-    "kaynaklar": {
-     "aksam": "KYK Yemek Listesi",
-     "kahvalti": "KampüsCepte"
+    "ozet": {
+     "kahvalti": "Peynirli Omlet | Patates Kızartması | Peynirli | Zeytinli",
+     "aksam": "Mercimek Çorba | Fırında Tavuk Biftek | Makarna Salatası | Ayran"
     },
-    "kahvalti": [
-     "Haşlanmış yumurta",
-     "Patates kızartma",
-     "Sade kek",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
-    ]
+    "kaynaklar": {
+     "kahvalti": "KYK Yemek Listesi",
+     "aksam": "KYK Yemek Listesi"
+    }
    },
    "2026-12-23": {
     "kahvalti": [
