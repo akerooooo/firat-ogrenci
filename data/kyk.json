@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-15T06:28:10.821Z",
+  "guncelleme": "2026-12-15T06:48:10.569Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -633,12 +633,22 @@
    },
    "2026-12-16": {
     "kahvalti": [
-     "Haşlanmış yumurta",
-     "Sosis kızartma",
-     "Simit",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Haşlanmış Yumurta",
+      "kcal": "70"
+     },
+     {
+      "ad": "Sosis Kızartma",
+      "kcal": "330"
+     },
+     {
+      "ad": "Simit",
+      "kcal": "292"
+     },
+     {
+      "ad": "Beyaz Peynir",
+      "kcal": "120"
+     }
     ],
     "aksam": [
      {
@@ -662,20 +672,30 @@
      "aksam": "Tarhana Çorbası | Fırında Tavuk | Soslu Makarna | Şekerpare"
     },
     "kaynaklar": {
-     "kahvalti": "KampüsCepte"
+     "kahvalti": "KYK Yemek Listesi"
     }
    },
    "2026-12-17": {
     "kahvalti": [
-     "Peynirli omlet",
-     "Patates salatası",
-     "Karışık pizza",
-     "Labne peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Haşlanmış Yumurta",
+      "kcal": "70"
+     },
+     {
+      "ad": "Patates Kızartması",
+      "kcal": "300"
+     },
+     {
+      "ad": "Sade Poğaça",
+      "kcal": "292"
+     },
+     {
+      "ad": "Krem Peynir",
+      "kcal": "48"
+     }
     ],
     "kaynaklar": {
-     "kahvalti": "KampüsCepte",
+     "kahvalti": "KYK Yemek Listesi",
      "aksam": "KampüsCepte"
     },
     "aksam": [
@@ -687,15 +707,25 @@
    },
    "2026-12-18": {
     "kahvalti": [
-     "Haşlanmış yumurta",
-     "Karışık kızartma",
-     "Dere otlu poğaça",
-     "Beyaz peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Sade Omlet",
+      "kcal": "115"
+     },
+     {
+      "ad": "Salçalı Sosis",
+      "kcal": null
+     },
+     {
+      "ad": "Patates Kavurması",
+      "kcal": "180"
+     },
+     {
+      "ad": "Labne Peynir",
+      "kcal": "38"
+     }
     ],
     "kaynaklar": {
-     "kahvalti": "KampüsCepte",
+     "kahvalti": "KYK Yemek Listesi",
      "aksam": "KampüsCepte"
     },
     "aksam": [
@@ -708,15 +738,25 @@
    },
    "2026-12-19": {
     "kahvalti": [
-     "Sucuklu omlet",
-     "Sosis kızartma",
-     "Peynirli / ıspanaklı börek",
-     "Kaşar peynir",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Peynirli Omlet",
+      "kcal": "205"
+     },
+     {
+      "ad": "Patates Kavurması",
+      "kcal": "180"
+     },
+     {
+      "ad": "Domates Salatalık",
+      "kcal": "25"
+     },
+     {
+      "ad": "Zeytinli / Peynirli Açma",
+      "kcal": "290 / 290"
+     }
     ],
     "kaynaklar": {
-     "kahvalti": "KampüsCepte",
+     "kahvalti": "KYK Yemek Listesi",
      "aksam": "KampüsCepte"
     },
     "aksam": [
@@ -728,16 +768,25 @@
    },
    "2026-12-20": {
     "kahvalti": [
-     "Haşlanmış yumurta",
-     "Patates kavurması",
-     "Pişi",
-     "Domates-salatalık",
-     "Reçel",
-     "Siyah / yeşil zeytin",
-     "Çay"
+     {
+      "ad": "Kaşarlı Omlet",
+      "kcal": "215"
+     },
+     {
+      "ad": "Salçalı Sosis",
+      "kcal": null
+     },
+     {
+      "ad": "Zeytinli / Peynirli Açma",
+      "kcal": "290 / 290"
+     },
+     {
+      "ad": "Krem Peynir",
+      "kcal": "48"
+     }
     ],
     "kaynaklar": {
-     "kahvalti": "KampüsCepte",
+     "kahvalti": "KYK Yemek Listesi",
      "aksam": "KampüsCepte"
     },
     "aksam": [
