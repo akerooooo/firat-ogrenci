@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-15T07:48:18.805Z",
+  "guncelleme": "2026-12-15T08:08:28.524Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -923,10 +923,6 @@
     "ozet": {
      "kahvalti": "Peynirli Omlet | Patates Kızartması | Peynirli | Zeytinli",
      "aksam": "Mercimek Çorba | Fırında Tavuk Biftek | Makarna Salatası | Ayran"
-    },
-    "kaynaklar": {
-     "kahvalti": "KYK Yemek Listesi",
-     "aksam": "KYK Yemek Listesi"
     }
    },
    "2026-12-23": {
