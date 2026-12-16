@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-16T07:31:55.551Z",
+  "guncelleme": "2026-12-16T07:51:57.793Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -676,43 +676,43 @@
    "2026-12-17": {
     "kahvalti": [
      {
-      "ad": "Sade Omlet",
-      "kcal": "115"
+      "ad": "Peynirli Omlet",
+      "kcal": "205"
      },
      {
-      "ad": "Salçalı Sosis",
-      "kcal": null
+      "ad": "Patates Salatası",
+      "kcal": "140"
      },
      {
-      "ad": "Zeytinli / Ispanaklı Börek",
-      "kcal": "290 / 300"
+      "ad": "Karışık Pizza",
+      "kcal": "280"
      },
      {
-      "ad": "Krem Peynir",
-      "kcal": "48"
+      "ad": "Labne Peynir",
+      "kcal": "38"
      }
     ],
     "aksam": [
      {
-      "ad": "Tarhana Çorba / Domates Çorba",
-      "kcal": "150 / 75"
+      "ad": "Ezogelin Çorbası / Tutmaç Çorbası",
+      "kcal": "114 / 186"
      },
      {
-      "ad": "Tavuk Tantuni / Taze Fasülye / Karnıyarık",
-      "kcal": "458 / 100 / 250"
+      "ad": "Çiftlik Köfte / Tavuk Kavurma / Sebze Graten",
+      "kcal": "300 / 310 / 240"
      },
      {
-      "ad": "Soslu Makarna",
-      "kcal": "310"
+      "ad": "Şehriyeli Pirinç Pilavı",
+      "kcal": "260"
      },
      {
-      "ad": "Helva",
+      "ad": "Ayran",
       "kcal": "152"
      }
     ],
     "ozet": {
-     "kahvalti": "Sade Omlet | Salçalı Sosis | Zeytinli | Krem Peynir",
-     "aksam": "Tarhana Çorba | Tavuk Tantuni | Soslu Makarna | Helva"
+     "kahvalti": "Peynirli Omlet | Patates Salatası | Karışık Pizza | Labne Peynir",
+     "aksam": "Ezogelin Çorbası | Çiftlik Köfte | Şehriyeli Pirinç Pilavı | Ayran"
     }
    },
    "2026-12-18": {
