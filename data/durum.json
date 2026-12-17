@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-17T10:15:42.161Z",
+ "sonDeneme": "2026-12-17T10:35:45.243Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-17T10:15:42.161Z",
-   "durum": "hata",
-   "hata": "kygm.gsb.gov.tr: ERR_TLS_CERT_ALTNAME_INVALID · Hostname/IP does not match certificate's altnames: Host: kygm.gsb.gov.tr. is not in the cert's altnames: DNS:*.gonulluyuzbiz.gov.tr, DNS:gonulluyuzbiz.gov.tr",
-   "sonBasari": "2026-12-17T09:55:55.025Z"
-  },
-  "okul": {
-   "sonDeneme": "2026-12-17T10:15:42.161Z",
+   "sonDeneme": "2026-12-17T10:35:45.243Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-17T10:15:42.161Z"
+   "sonBasari": "2026-12-17T10:35:45.243Z"
+  },
+  "okul": {
+   "sonDeneme": "2026-12-17T10:35:45.243Z",
+   "durum": "ok",
+   "hata": null,
+   "sonBasari": "2026-12-17T10:35:45.243Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-17T10:15:42.161Z",
-   "sonBasari": "2026-12-17T10:15:42.161Z"
+   "sonDeneme": "2026-12-17T10:35:45.243Z",
+   "sonBasari": "2026-12-17T10:35:45.243Z"
   }
  }
 }
