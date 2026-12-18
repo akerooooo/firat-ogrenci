@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T20:41:32.238Z",
+ "guncelleme": "2026-12-18T21:01:33.298Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -308,6 +308,116 @@
     "tur": "Tamamlayıcı",
     "ad": "Cacık",
     "kcal": 131
+   }
+  ],
+  "2026-12-21": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Orman Kebabı",
+    "kcal": 406
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Yayla Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Meyve",
+    "kcal": 60
+   }
+  ],
+  "2026-12-22": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Taze Fasulye",
+    "kcal": 222
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mercimek Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tulumba",
+    "kcal": 430
+   }
+  ],
+  "2026-12-23": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Somon Kızartma",
+    "kcal": 460
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Mercimek Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mevsim Salata",
+    "kcal": 123
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tahin Helva",
+    "kcal": 212
+   }
+  ],
+  "2026-12-24": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Et Haşlama",
+    "kcal": 237
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Kadayıf",
+    "kcal": 246
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Ayran",
+    "kcal": 72
+   }
+  ],
+  "2026-12-25": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Kıymalı Pırasa",
+    "kcal": 187
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Peynirli Makarna",
+    "kcal": 354
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Ezogelin Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
    }
   ]
  }
