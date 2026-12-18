@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-18T07:39:09.300Z",
+  "guncelleme": "2026-12-18T07:59:17.127Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -760,43 +760,43 @@
    "2026-12-19": {
     "kahvalti": [
      {
-      "ad": "Haşlanmış Yumurta",
-      "kcal": "70"
+      "ad": "Sucuklu Omlet",
+      "kcal": null
      },
      {
-      "ad": "Patates Kızartması",
-      "kcal": "300"
+      "ad": "Sosis Kızartma",
+      "kcal": "330"
      },
      {
-      "ad": "Peynirli Börek",
-      "kcal": "300"
+      "ad": "Peynirli / Ispanaklı Börek",
+      "kcal": "450 / 300"
      },
      {
-      "ad": "Krem Peynir",
-      "kcal": "48"
+      "ad": "Kaşar Peyniri",
+      "kcal": "140"
      }
     ],
     "aksam": [
      {
-      "ad": "Ezogelin Çorba / Tutmaç Çorba",
-      "kcal": "114 / 181"
+      "ad": "Ezogelin Çorbası / Mısır Çorbası",
+      "kcal": "114 / 129"
      },
      {
-      "ad": "Soslu Fırında Tavuk / Mevsim Türlü / Etli Nohutlu Mantı",
-      "kcal": "250 / 104 / 420"
+      "ad": "Tavuk Tantuni / Taze Fasulye / Karnıyarık",
+      "kcal": "458 / 96 / 250"
      },
      {
-      "ad": "Makarna Salatası",
-      "kcal": "140"
+      "ad": "Soslu Makarna",
+      "kcal": "260"
      },
      {
-      "ad": "Cacık",
+      "ad": "Ayran",
       "kcal": "120"
      }
     ],
     "ozet": {
-     "kahvalti": "Haşlanmış Yumurta | Patates Kızartması | Peynirli Börek | Krem Peynir",
-     "aksam": "Süzme Çorba | Ekmek Arası Köfte | Erişte Pilav | Cacık"
+     "kahvalti": "Sucuklu Omlet | Sosis Kızartma | Peynirli | Kaşar Peyniri",
+     "aksam": "Ezogelin Çorbası | Tavuk Tantuni | Soslu Makarna | Ayran"
     }
    },
    "2026-12-20": {
