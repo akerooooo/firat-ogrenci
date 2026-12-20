@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-20T21:48:45.297Z",
+ "sonDeneme": "2026-12-20T22:08:44.815Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-20T21:48:45.297Z",
+   "sonDeneme": "2026-12-20T22:08:44.815Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-20T21:48:45.297Z"
+   "sonBasari": "2026-12-20T22:08:44.815Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-20T21:48:45.297Z",
+   "sonDeneme": "2026-12-20T22:08:44.815Z",
    "durum": "ok",
-   "hata": "Resmî site erişilemedi (unievi.firat.edu.tr: UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: unievi.firat.edu.tr:443, timeout: 10000ms)); eksik günler KampüsCepte'den alındı.",
-   "sonBasari": "2026-12-20T21:48:45.297Z"
+   "hata": null,
+   "sonBasari": "2026-12-20T22:08:44.815Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-20T21:48:45.297Z",
-   "sonBasari": "2026-12-20T21:48:45.297Z"
+   "sonDeneme": "2026-12-20T22:08:44.815Z",
+   "sonBasari": "2026-12-20T22:08:44.815Z"
   }
  }
 }
