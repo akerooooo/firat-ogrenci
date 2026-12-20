@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-20T01:05:43.402Z",
+ "sonDeneme": "2026-12-20T01:25:49.206Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-20T01:05:43.402Z",
+   "sonDeneme": "2026-12-20T01:25:49.206Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-20T01:05:43.402Z"
+   "sonBasari": "2026-12-20T01:25:49.206Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-20T01:05:43.402Z",
+   "sonDeneme": "2026-12-20T01:25:49.206Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-20T01:05:43.402Z"
+   "sonBasari": "2026-12-20T01:25:49.206Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-20T01:05:43.402Z",
-   "sonBasari": "2026-12-20T01:05:43.402Z"
+   "sonDeneme": "2026-12-20T01:25:49.206Z",
+   "sonBasari": "2026-12-20T01:25:49.206Z"
   }
  }
 }
