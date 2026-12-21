@@ -9,7 +9,7 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/aralik-2026",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2026-12-21T12:50:49.502Z",
+  "guncelleme": "2026-12-21T13:10:50.844Z",
   "gunler": {
    "2026-12-01": {
     "kahvalti": [
@@ -926,6 +926,28 @@
     }
    },
    "2026-12-23": {
+    "aksam": [
+     {
+      "ad": "Mercimek Çorbası",
+      "kcal": "140"
+     },
+     {
+      "ad": "Balık Izgara / Karışık Kızartma",
+      "kcal": "210 / 300"
+     },
+     {
+      "ad": "Mevsim Salata",
+      "kcal": "310"
+     },
+     {
+      "ad": "Helva",
+      "kcal": "152"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Menemen",
      "Patates salatası",
@@ -933,19 +955,31 @@
      "Krem peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Mercimek çorbası",
-     "Balık / Soslu karışık kızartma",
-     "Mevsim salata",
-     "Helva"
     ]
    },
    "2026-12-24": {
+    "aksam": [
+     {
+      "ad": "Tarhana / Domates Çorba",
+      "kcal": "114 / 129"
+     },
+     {
+      "ad": "Rosto Köfte / Sulu Patates / Şinitzel",
+      "kcal": "325 / 300 / 200"
+     },
+     {
+      "ad": "Şehriyeli Bulgur Pilavı",
+      "kcal": "280"
+     },
+     {
+      "ad": "Kısır",
+      "kcal": "285"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Haşlanmış yumurta",
      "Domates-salatalık",
@@ -954,19 +988,31 @@
      "Kaşar peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Tarhana çorbası / Domates çorbası",
-     "Rosto köfte / Sulu patates / Şinitzel",
-     "Şehriyeli bulgur pilavı",
-     "Kısır"
     ]
    },
    "2026-12-25": {
+    "aksam": [
+     {
+      "ad": "Mercimek Çorbası / Ayran Aşı Çorbası",
+      "kcal": "140 / 150"
+     },
+     {
+      "ad": "Etli Kuru Fasulye / Dolma / Tavuk Kavurma",
+      "kcal": "193"
+     },
+     {
+      "ad": "Şehriyeli Pirinç Pilavı",
+      "kcal": "260"
+     },
+     {
+      "ad": "Yoğurt / Tulumba",
+      "kcal": "120"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Sade omlet",
      "Karışık kızartma",
@@ -975,20 +1021,31 @@
      "Beyaz peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Mercimek çorbası / Ayran aşı çorbası",
-     "Etli kuru fasulye / Dolma / Tavuk kavurma",
-     "Şehriyeli pirinç pilavı",
-     "Yoğurt",
-     "Tulumba"
     ]
    },
    "2026-12-26": {
+    "aksam": [
+     {
+      "ad": "Terbiyeli Sebze Çorbası / Şehriye Çorbası",
+      "kcal": "112 / 227"
+     },
+     {
+      "ad": "Tavuk Tantunİ / Yoğurtlu Mantı / Taze Fasulye",
+      "kcal": "358 / 380 / 240"
+     },
+     {
+      "ad": "Soslu Makarna",
+      "kcal": "310"
+     },
+     {
+      "ad": "Ayran",
+      "kcal": "74"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Haşlanmış yumurta",
      "Mevsim sebzeleri söğüş",
@@ -998,19 +1055,31 @@
      "Reçel",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Terbiyeli sebze çorbası / Şehriye çorbası",
-     "Tavuk tantuni / Etli yoğurtlu mantı / Taze fasulye",
-     "Soslu makarna",
-     "Ayran"
     ]
    },
    "2026-12-27": {
+    "aksam": [
+     {
+      "ad": "Tarhana Çorbası / Yayla Çorbası",
+      "kcal": "150 / 118"
+     },
+     {
+      "ad": "Orman Kebabı / Ispanak Yemeği",
+      "kcal": "300 / 310 / 260"
+     },
+     {
+      "ad": "Şehriyeli Bulgur Pilavı",
+      "kcal": "280"
+     },
+     {
+      "ad": "Mevsim Salata",
+      "kcal": "60"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Peynirli omlet",
      "Patates salatası",
@@ -1018,19 +1087,31 @@
      "Krem peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Tarhana çorbası / Yayla çorbası",
-     "Orman kebabı / Ispanak yemeği / Külbastı",
-     "Sebzeli bulgur pilavı",
-     "Mevsim salata"
     ]
    },
    "2026-12-28": {
+    "aksam": [
+     {
+      "ad": "Dövme Çorbası / Domates Çorbası",
+      "kcal": "115 / 75"
+     },
+     {
+      "ad": "Köfte Burger / Tavuk Burger / Yoğurtlu Karnabahar",
+      "kcal": "380 / 250 / 240"
+     },
+     {
+      "ad": "Soslu Makarna",
+      "kcal": "310"
+     },
+     {
+      "ad": "Ayran / Meyve Suyu",
+      "kcal": "74 / 100"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Haşlanmış yumurta",
      "Sosis kızartma",
@@ -1038,19 +1119,31 @@
      "Beyaz peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Dövme çorbası / Domates çorbası",
-     "Hamburger köfte + patates / Tavuk burger / Yoğurtlu karnabahar",
-     "Soslu makarna",
-     "Ayran veya meyve suyu"
     ]
    },
    "2026-12-29": {
+    "aksam": [
+     {
+      "ad": "Mercimek Çorbası / Ayran Aşı Çorbası",
+      "kcal": "140 / 150"
+     },
+     {
+      "ad": "Etli Kuru Fasulye / Karışık Kızartma / Tavuk Çöp Şiş",
+      "kcal": "193 / 460 / 325"
+     },
+     {
+      "ad": "Şehriyeli Pirinç Pilavı",
+      "kcal": "260"
+     },
+     {
+      "ad": "Baklava",
+      "kcal": "285"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Sucuklu omlet",
      "Patates kavurması",
@@ -1059,20 +1152,31 @@
      "Beyaz peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Mercimek çorbası / Ayran aşı çorbası",
-     "Etli kuru fasulye / Mevsim soslu karışık kızartma / Tavuk çöp şiş",
-     "Şehriyeli pirinç pilavı",
-     "Cevizli baklava",
-     "Turşu"
     ]
    },
    "2026-12-30": {
+    "aksam": [
+     {
+      "ad": "Tarhana Çorbası / Mısır Çorbası",
+      "kcal": "150 / 113"
+     },
+     {
+      "ad": "Çıtır Tavuk / Ispanak Kavurma / Güveç",
+      "kcal": "600 / 170 / 200"
+     },
+     {
+      "ad": "Soslu Makarna",
+      "kcal": "310"
+     },
+     {
+      "ad": "Mandalina / Elma",
+      "kcal": "93 / 72"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Haşlanmış yumurta",
      "Salçalı sosis",
@@ -1080,19 +1184,31 @@
      "Labne peynir",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Tarhana çorbası / Mısır çorbası",
-     "Çıtır tavuk / Ispanak kavurma / Güveç",
-     "Soslu makarna",
-     "Mandalina / elma"
     ]
    },
    "2026-12-31": {
+    "aksam": [
+     {
+      "ad": "Yayla Çorbası / Ezogelin Çorbası",
+      "kcal": "118 / 114"
+     },
+     {
+      "ad": "Tas Kebabı / Tavuk Kavurma / Bezelye",
+      "kcal": "378 / 310 / 180"
+     },
+     {
+      "ad": "Şehriyeli Bulgur Pilavı",
+      "kcal": "280"
+     },
+     {
+      "ad": "Puding",
+      "kcal": "150"
+     }
+    ],
+    "kaynaklar": {
+     "aksam": "KYK Yemek Listesi",
+     "kahvalti": "KampüsCepte"
+    },
     "kahvalti": [
      "Kaşarlı omlet",
      "Patates kızartma",
@@ -1100,16 +1216,6 @@
      "Reçel",
      "Siyah / yeşil zeytin",
      "Çay"
-    ],
-    "kaynaklar": {
-     "kahvalti": "KampüsCepte",
-     "aksam": "KampüsCepte"
-    },
-    "aksam": [
-     "Yayla çorbası / Ezogelin çorbası",
-     "Tas kebabı / Tavuk kavurma / Bezelye yemeği",
-     "Şehriyeli bulgur pilavı",
-     "Puding"
     ]
    }
   }
