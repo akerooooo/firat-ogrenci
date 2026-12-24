@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-24T06:01:44.216Z",
+ "sonDeneme": "2026-12-24T06:21:46.258Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-24T06:01:44.216Z",
-   "durum": "ok",
-   "hata": null,
+   "sonDeneme": "2026-12-24T06:21:46.258Z",
+   "durum": "hata",
+   "hata": "kygm.gsb.gov.tr: UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: kygm.gsb.gov.tr:443, timeout: 10000ms)",
    "sonBasari": "2026-12-24T06:01:44.216Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-24T06:01:44.216Z",
+   "sonDeneme": "2026-12-24T06:21:46.258Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-24T06:01:44.216Z"
+   "sonBasari": "2026-12-24T06:21:46.258Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-24T06:01:44.216Z",
-   "sonBasari": "2026-12-24T06:01:44.216Z"
+   "sonDeneme": "2026-12-24T06:21:46.258Z",
+   "sonBasari": "2026-12-24T06:21:46.258Z"
   }
  }
 }
