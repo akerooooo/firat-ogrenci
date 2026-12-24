@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T10:22:08.694Z",
+ "guncelleme": "2026-12-24T10:42:15.193Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -419,6 +419,95 @@
     "ad": "Yoğurt",
     "kcal": 64
    }
-  ]
+  ],
+  "2026-12-28": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Et Kavurma",
+    "kcal": 339
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Toyga Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tulumba",
+    "kcal": 430
+   }
+  ],
+  "2026-12-29": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Patates",
+    "kcal": 250
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Turşu",
+    "kcal": 22
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2026-12-30": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Antep Tava",
+    "kcal": 400
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Makarna",
+    "kcal": 355
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mercimek Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Mevsim Salata",
+    "kcal": 123
+   }
+  ],
+  "2026-12-31": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Nohut",
+    "kcal": 350
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Turşu",
+    "kcal": 22
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2027-01-01": []
  }
 }
