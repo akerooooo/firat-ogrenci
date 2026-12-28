@@ -1,30 +1,30 @@
 {
- "sonDeneme": "2026-12-28T20:58:48.554Z",
+ "sonDeneme": "2026-12-28T21:18:52.728Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-28T20:58:48.554Z",
-   "durum": "hata",
-   "hata": "kygm.gsb.gov.tr: UND_ERR_CONNECT_TIMEOUT · Connect Timeout Error (attempted address: kygm.gsb.gov.tr:443, timeout: 10000ms)",
-   "sonBasari": "2026-12-28T20:44:54.067Z"
+   "sonDeneme": "2026-12-28T21:18:52.728Z",
+   "durum": "ok",
+   "hata": null,
+   "sonBasari": "2026-12-28T21:18:52.728Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-28T20:58:48.554Z",
+   "sonDeneme": "2026-12-28T21:18:52.728Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-28T20:58:48.554Z"
+   "sonBasari": "2026-12-28T21:18:52.728Z"
   },
   "otobus": {
-   "durum": "ok",
+   "durum": "hata",
    "kaynak": "https://elazigkart.elazig.bel.tr/wheremybus",
-   "hata": null,
-   "sonDeneme": "2026-12-27T21:15:22.482Z",
+   "hata": "elazigulasim.com: TimeoutError · The operation was aborted due to timeout",
+   "sonDeneme": "2026-12-28T21:18:52.728Z",
    "sonBasari": "2026-12-27T21:15:22.482Z"
   },
   "kyk": {
    "durum": "ok",
    "hata": null,
-   "sonDeneme": "2026-12-28T20:58:48.554Z",
-   "sonBasari": "2026-12-28T20:58:48.554Z"
+   "sonDeneme": "2026-12-28T21:18:52.728Z",
+   "sonBasari": "2026-12-28T21:18:52.728Z"
   }
  }
 }
