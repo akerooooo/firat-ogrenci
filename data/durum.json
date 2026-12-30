@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-30T09:04:29.271Z",
+ "sonDeneme": "2026-12-30T09:24:43.596Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-30T09:04:29.271Z",
+   "sonDeneme": "2026-12-30T09:24:43.596Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-30T09:04:29.271Z"
+   "sonBasari": "2026-12-30T09:24:43.596Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-30T09:04:29.271Z",
+   "sonDeneme": "2026-12-30T09:24:43.596Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-30T09:04:29.271Z"
+   "sonBasari": "2026-12-30T09:24:43.596Z"
   },
   "otobus": {
    "durum": "ok",
@@ -22,9 +22,9 @@
   },
   "kyk": {
    "durum": "ok",
-   "hata": null,
-   "sonDeneme": "2026-12-30T09:04:29.271Z",
-   "sonBasari": "2026-12-30T09:04:29.271Z"
+   "hata": "Bazı kaynaklar alınamadı: kykyemekliste: https://kykyemekliste.com/elazig/kahvalti -> HTTP 403",
+   "sonDeneme": "2026-12-30T09:24:43.596Z",
+   "sonBasari": "2026-12-30T09:24:43.596Z"
   }
  }
 }
