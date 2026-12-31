@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2026-12-31T22:10:21.227Z",
+ "sonDeneme": "2026-12-31T22:30:25.269Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2026-12-31T22:10:21.227Z",
+   "sonDeneme": "2026-12-31T22:30:25.269Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-31T22:10:21.227Z"
+   "sonBasari": "2026-12-31T22:30:25.269Z"
   },
   "okul": {
-   "sonDeneme": "2026-12-31T22:10:21.227Z",
+   "sonDeneme": "2026-12-31T22:30:25.269Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2026-12-31T22:10:21.227Z"
+   "sonBasari": "2026-12-31T22:30:25.269Z"
   },
   "otobus": {
    "durum": "ok",
@@ -22,9 +22,9 @@
   },
   "kyk": {
    "durum": "ok",
-   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: Yurt menü arşivi boş geldi",
-   "sonDeneme": "2026-12-31T22:10:21.227Z",
-   "sonBasari": "2026-12-31T22:10:21.227Z"
+   "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: Yurt menü arşivi boş geldi · kykyemekliste: https://kykyemekliste.com/elazig/aksam -> HTTP 403",
+   "sonDeneme": "2026-12-31T22:30:25.269Z",
+   "sonBasari": "2026-12-31T22:30:25.269Z"
   }
  }
 }
