@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T05:47:42.446Z",
+ "guncelleme": "2026-12-31T06:07:43.230Z",
  "kaynak": "https://unievi.firat.edu.tr/tr",
  "gunler": {
   "2026-12-01": [
@@ -508,6 +508,116 @@
     "kcal": 64
    }
   ],
-  "2027-01-01": []
+  "2027-01-01": [],
+  "2027-01-04": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Kuru Fasulye",
+    "kcal": 336
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Tel Şehriyeli Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Turşu",
+    "kcal": 22
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2027-01-05": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Hamburger Köfte",
+    "kcal": 309
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Makarna",
+    "kcal": 355
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Terbiyeli Havuç Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tulumba Tatlısı",
+    "kcal": 430
+   }
+  ],
+  "2027-01-06": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Tavuk Kavurma",
+    "kcal": 385
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Mercimek Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Havuç Tarator",
+    "kcal": 64
+   }
+  ],
+  "2027-01-07": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Etli Taze Fasulye",
+    "kcal": 222
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Garnitürlü Pirinç Pilavı",
+    "kcal": 326
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Tarhana Çorba",
+    "kcal": 183
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Yoğurt",
+    "kcal": 64
+   }
+  ],
+  "2027-01-08": [
+   {
+    "tur": "Ana Yemek",
+    "ad": "Tas Kebap",
+    "kcal": 237
+   },
+   {
+    "tur": "Yardımcı Yemek",
+    "ad": "Arpa Şehriyeli Bulgur Pilavı",
+    "kcal": 291
+   },
+   {
+    "tur": "Eşlikçi",
+    "ad": "Ezogelin Çorba",
+    "kcal": 115
+   },
+   {
+    "tur": "Tamamlayıcı",
+    "ad": "Tahin Helva",
+    "kcal": 212
+   }
+  ]
  }
 }
