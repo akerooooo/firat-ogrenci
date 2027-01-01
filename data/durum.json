@@ -1,30 +1,30 @@
 {
- "sonDeneme": "2027-01-01T20:53:32.301Z",
+ "sonDeneme": "2027-01-01T21:13:31.804Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2027-01-01T20:53:32.301Z",
+   "sonDeneme": "2027-01-01T21:13:31.804Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2027-01-01T20:53:32.301Z"
+   "sonBasari": "2027-01-01T21:13:31.804Z"
   },
   "okul": {
-   "sonDeneme": "2027-01-01T20:53:32.301Z",
+   "sonDeneme": "2027-01-01T21:13:31.804Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2027-01-01T20:53:32.301Z"
+   "sonBasari": "2027-01-01T21:13:31.804Z"
   },
   "otobus": {
    "durum": "ok",
    "kaynak": "https://elazigkart.elazig.bel.tr/wheremybus",
    "hata": null,
-   "sonDeneme": "2026-12-31T21:10:04.367Z",
-   "sonBasari": "2026-12-31T21:10:04.367Z"
+   "sonDeneme": "2027-01-01T21:13:31.804Z",
+   "sonBasari": "2027-01-01T21:13:31.804Z"
   },
   "kyk": {
    "durum": "ok",
    "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: Yurt menü arşivi boş geldi",
-   "sonDeneme": "2027-01-01T20:53:32.301Z",
-   "sonBasari": "2027-01-01T20:53:32.301Z"
+   "sonDeneme": "2027-01-01T21:13:31.804Z",
+   "sonBasari": "2027-01-01T21:13:31.804Z"
   }
  }
 }
