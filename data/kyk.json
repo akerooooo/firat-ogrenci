@@ -9,7 +9,649 @@
   "kaynak": "https://www.kykyurtmenu.com/elazig/arsiv/ocak-2027",
   "kaynakAdi": "KYK Yurt Menü",
   "tur": "sehir",
-  "guncelleme": "2027-01-01T12:32:19.725Z",
-  "gunler": {}
+  "guncelleme": "2027-01-01T12:52:35.295Z",
+  "gunler": {
+   "2027-01-01": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Mevsim sebzeleri söğüş",
+     "Simit",
+     "Sürülebilir çikolata",
+     "Kaşar peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası / Şehriye çorbası",
+     "Fırında tavuk incik / Etli kuru fasulye / Yoğurtlu karnabahar",
+     "Gökkuşağı pirinç pilavı",
+     "Ezme"
+    ]
+   },
+   "2027-01-02": {
+    "kahvalti": [
+     "Sade omlet",
+     "Karışık kızartma",
+     "Zeytinli / peynirli açma",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Yayla çorbası",
+     "Çiftlik köfte / Tavuk kavurma / Yoğurtlu kabak",
+     "Soslu makarna",
+     "Mevsim salata"
+    ]
+   },
+   "2027-01-03": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates salatası",
+     "Milföy börek",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Süzme çorbası / Düğün çorbası",
+     "Sebzeli tavuk biftek / Etli karışık kuru dolma / Zeytinyağlı brokoli",
+     "Şehriyeli bulgur pilavı",
+     "Haydari",
+     "Portakal / elma"
+    ]
+   },
+   "2027-01-04": {
+    "kahvalti": [
+     "Peynirli omlet",
+     "Mevsim sebzeleri söğüş",
+     "Dere otlu poğaça",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Ezogelin çorbası / Tutmaç çorbası",
+     "Harput köfte / Nugget / Zeytinyağlı pırasa",
+     "Erişte pilavı",
+     "Cacık",
+     "Cevizli baklava"
+    ]
+   },
+   "2027-01-05": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kızartma",
+     "Kek",
+     "Bal",
+     "Tereyağı",
+     "Üçgen peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası",
+     "Tavuk döner / Karışık mevsim sebze kızartma",
+     "Sade pirinç pilavı",
+     "Ayran"
+    ]
+   },
+   "2027-01-06": {
+    "kahvalti": [
+     "Menemen",
+     "Haşlanmış yumurta",
+     "Peynirli / ıspanaklı börek",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Şehriye çorbası / Ayran aşı çorbası",
+     "Etli lahana sarması / Şinitzel / Ispanak yemeği",
+     "Soslu makarna",
+     "Havuç tarator"
+    ]
+   },
+   "2027-01-07": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kavurması",
+     "Karışık pizza",
+     "Krem peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Yayla çorbası",
+     "Fırında tavuk pirzola / Karışık kıymalı musakka / Karnabahar yemeği",
+     "Kısır",
+     "Mandalina / elma"
+    ]
+   },
+   "2027-01-08": {
+    "kahvalti": [
+     "Kaşarlı omlet",
+     "Salçalı sosis",
+     "Simit",
+     "Tahinli pekmez",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Şehriye çorbası / Sebze çorbası",
+     "Ekmek arası köfte / Tavuk sote / Zeytinyağlı karışık sebze",
+     "Makarna salatası",
+     "Ayran veya meyve suyu"
+    ]
+   },
+   "2027-01-09": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kızartma",
+     "Sade poğaça",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası",
+     "Balık / Zeytinyağlı kuru dolma",
+     "Mevsim salata",
+     "Helva"
+    ]
+   },
+   "2027-01-10": {
+    "kahvalti": [
+     "Sucuklu omlet",
+     "Haşlanmış patates",
+     "Domates-salatalık",
+     "Milföy börek",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Domates çorbası / Düğün çorbası",
+     "Kuşbaşılı patlıcan kebabı / Tavuk çöp şiş / Sebze graten",
+     "Şehriyeli pirinç pilavı",
+     "Pembe sultan"
+    ]
+   },
+   "2027-01-11": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Fırın patates",
+     "Zeytinli / peynirli açma",
+     "Kaşar peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Mısır çorbası",
+     "Tavuk tantuni / Etli taze fasulye / Mücver",
+     "Soslu makarna",
+     "Ayran"
+    ]
+   },
+   "2027-01-12": {
+    "kahvalti": [
+     "Sade omlet",
+     "Karışık kızartma",
+     "Kakaolu kek",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası / Şehriye çorbası",
+     "Etli kuru fasulye / Baget kızartma / Yoğurtlu patlıcan söğürme",
+     "Nohutlu pirinç pilavı",
+     "Mercimek köfte",
+     "Cevizli baklava"
+    ]
+   },
+   "2027-01-13": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Sosis kızartma",
+     "Simit",
+     "Domates-salatalık",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Ezogelin çorbası / Sebze çorbası",
+     "Hamburger köfte + patates / Tavuk burger / Karnabahar yemeği",
+     "Sebzeli bulgur pilavı",
+     "Ayran veya meyve suyu"
+    ]
+   },
+   "2027-01-14": {
+    "kahvalti": [
+     "Peynirli omlet",
+     "Patates salatası",
+     "Dere otlu poğaça",
+     "Labne peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Dövme çorbası / Süzme çorbası",
+     "Tavuk külbastı / Etli patates / Yoğurtlu ıspanak",
+     "Soslu makarna",
+     "Mevsim salata"
+    ]
+   },
+   "2027-01-15": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Salçalı sosis",
+     "Karışık pizza",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Yayla çorbası / Mercimek çorbası",
+     "Kavurma / Yoğurtlu mantı / Tavuk çöp şiş",
+     "Sade pirinç pilavı",
+     "Brownie"
+    ]
+   },
+   "2027-01-16": {
+    "kahvalti": [
+     "Sucuklu omlet",
+     "Patates kızartma",
+     "Peynirli / ıspanaklı börek",
+     "Reçel",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Düğün çorbası",
+     "Fırında tavuk biftek / Karnıyarık / Zeytinyağlı brokoli",
+     "Soslu makarna",
+     "Rus salatası"
+    ]
+   },
+   "2027-01-17": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Mevsim sebzeleri söğüş",
+     "Simit",
+     "Bal",
+     "Tereyağı",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Ezogelin çorbası / Tutmaç çorbası",
+     "Ekmek arası köfte / Şinitzel / Zeytinyağlı pırasa",
+     "Şehriyeli bulgur pilavı",
+     "Ayran",
+     "Mandalina"
+    ]
+   },
+   "2027-01-18": {
+    "kahvalti": [
+     "Kaşarlı omlet",
+     "Patates kavurması",
+     "Zeytinli / peynirli açma",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası",
+     "Tavuk döner / Yoğurtlu kış kabağı",
+     "Şehriyeli pirinç pilavı",
+     "Ayran"
+    ]
+   },
+   "2027-01-19": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Salçalı sosis",
+     "Kek",
+     "Reçel",
+     "Tereyağı",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Ezogelin çorbası / Mısır çorbası",
+     "Çiftlik kebabı / Şinitzel / Zeytinyağlı karışık sebze",
+     "Sebzeli bulgur pilavı",
+     "Sütlaç"
+    ]
+   },
+   "2027-01-20": {
+    "kahvalti": [
+     "Menemen",
+     "Patates kızartma",
+     "Milföy börek",
+     "Krem peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Süzme çorbası / Yayla çorbası",
+     "Tavuk tantuni / Taze fasulye / Karışık musakka",
+     "Çiğ köfte",
+     "Ayran veya meyve suyu"
+    ]
+   },
+   "2027-01-21": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Haşlanmış patates",
+     "Domates-salatalık",
+     "Peynirli / ıspanaklı börek",
+     "Kaşar peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Dövme çorbası / Ayran aşı çorbası",
+     "Fırında dizme köfte / Çıtır tavuk + patates kızartması / Mevsim türlü",
+     "Nohutlu pirinç pilavı",
+     "Haydari"
+    ]
+   },
+   "2027-01-22": {
+    "kahvalti": [
+     "Sade omlet",
+     "Salçalı sosis",
+     "Peynirli poğaça",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Sebze çorbası / Süzme çorbası",
+     "Etli lahana sarması / Kuru fasulye / Tavuk kavurma",
+     "Şehriyeli bulgur pilavı",
+     "Cacık",
+     "Şekerpare"
+    ]
+   },
+   "2027-01-23": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Mevsim sebzeleri söğüş",
+     "Karışık pizza",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mısır çorbası / Yayla çorbası",
+     "Fırında tavuk pirzola / Yoğurtlu mantı / Arap tava",
+     "Soslu makarna",
+     "Mevsim salata"
+    ]
+   },
+   "2027-01-24": {
+    "kahvalti": [
+     "Peynirli omlet",
+     "Patates kızartma",
+     "Simit",
+     "Sürülebilir çikolata",
+     "Reçel",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Domates çorbası",
+     "Ankara tava / Ispanak yemeği / Külbastı",
+     "Mercimek köfte",
+     "Mandalina / portakal"
+    ]
+   },
+   "2027-01-25": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates salatası",
+     "Dere otlu poğaça",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası / Ayran aşı çorbası",
+     "Hamburger köfte + patates / Tavuk burger / Yoğurtlu mantı",
+     "Fırında makarna",
+     "Ayran veya meyve suyu"
+    ]
+   },
+   "2027-01-26": {
+    "kahvalti": [
+     "Sucuklu omlet",
+     "Mevsim sebzeleri söğüş",
+     "Zeytinli / peynirli açma",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Düğün çorbası / Domates çorbası",
+     "Tavuk çöp şiş / Etli taze fasulye / Karışık mevsim kızartma",
+     "Şehriyeli bulgur pilavı",
+     "Havuç tarator",
+     "Portakal / elma"
+    ]
+   },
+   "2027-01-27": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kızartma",
+     "Peynirli / ıspanaklı börek",
+     "Reçel",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Yayla çorbası",
+     "Çiftlik köfte / Tavuk kavurma / Yoğurtlu karnabahar",
+     "Nohutlu pirinç pilavı",
+     "Tulumba"
+    ]
+   },
+   "2027-01-28": {
+    "kahvalti": [
+     "Kaşarlı omlet",
+     "Sosis kızartma",
+     "Milföy börek",
+     "Krem peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Mercimek çorbası",
+     "Balık / Kuru karışık dolma",
+     "Mevsim salata",
+     "Helva"
+    ]
+   },
+   "2027-01-29": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kavurması",
+     "Poğaça",
+     "Domates-salatalık",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Dövme çorbası / Domates çorbası",
+     "Patlıcan parmak kebabı / Yoğurtlu mantı / Tavuk baget kızartma",
+     "Kısır",
+     "Mandalina / elma"
+    ]
+   },
+   "2027-01-30": {
+    "kahvalti": [
+     "Sade omlet",
+     "Karışık kızartma",
+     "Simit",
+     "Tahinli pekmez",
+     "Labne peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Tarhana çorbası / Mısır çorbası",
+     "Etli kuru fasulye / Yoğurtlu karnabahar / Tavuk çöp şiş",
+     "Sade pirinç pilavı",
+     "Mercimek köfte",
+     "Cevizli baklava"
+    ]
+   },
+   "2027-01-31": {
+    "kahvalti": [
+     "Haşlanmış yumurta",
+     "Patates kızartma",
+     "Karışık pizza",
+     "Beyaz peynir",
+     "Siyah / yeşil zeytin",
+     "Çay"
+    ],
+    "kaynaklar": {
+     "kahvalti": "KampüsCepte",
+     "aksam": "KampüsCepte"
+    },
+    "aksam": [
+     "Yayla çorbası / Ezogelin çorbası",
+     "Tavuk tantuni / Patates oturtma / Taze fasulye",
+     "Soslu makarna",
+     "Ayran"
+    ]
+   }
+  }
  }
 }
