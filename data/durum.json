@@ -1,17 +1,17 @@
 {
- "sonDeneme": "2027-01-01T16:53:01.070Z",
+ "sonDeneme": "2027-01-01T17:13:12.426Z",
  "kaynaklar": {
   "yurtlar": {
-   "sonDeneme": "2027-01-01T16:53:01.070Z",
+   "sonDeneme": "2027-01-01T17:13:12.426Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2027-01-01T16:53:01.070Z"
+   "sonBasari": "2027-01-01T17:13:12.426Z"
   },
   "okul": {
-   "sonDeneme": "2027-01-01T16:53:01.070Z",
+   "sonDeneme": "2027-01-01T17:13:12.426Z",
    "durum": "ok",
    "hata": null,
-   "sonBasari": "2027-01-01T16:53:01.070Z"
+   "sonBasari": "2027-01-01T17:13:12.426Z"
   },
   "otobus": {
    "durum": "ok",
@@ -23,8 +23,8 @@
   "kyk": {
    "durum": "ok",
    "hata": "Bazı kaynaklar alınamadı: kykyurtmenu: Yurt menü arşivi boş geldi",
-   "sonDeneme": "2027-01-01T16:53:01.070Z",
-   "sonBasari": "2027-01-01T16:53:01.070Z"
+   "sonDeneme": "2027-01-01T17:13:12.426Z",
+   "sonBasari": "2027-01-01T17:13:12.426Z"
   }
  }
 }
